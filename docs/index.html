@@ -144,6 +144,13 @@
   .psg { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 8px; }
   .ps { display: flex; align-items: center; gap: 10px; min-width: 0; background: var(--surface-2); border-radius: 14px; padding: 9px 12px; box-shadow: inset 0 0 0 1.5px #aeb5bf; }
   .ps.plus { background: linear-gradient(135deg, rgba(240, 190, 60, 0.28), var(--surface-2) 70%); box-shadow: inset 0 0 0 1.5px #d6a21c; }
+  .skl { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .sk { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px; background: rgba(127,127,127,.14); font-size: .82rem; }
+  .sk svg.k { width: 18px; height: 18px; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .sk .stars { display: inline-flex; gap: 1px; }
+  .sk .stars svg { width: 12px; height: 12px; fill: rgba(127,127,127,.35); }
+  .sk .stars svg.on { fill: #f5b301; }
+  .ps.plus .psi { filter: drop-shadow(0 0 3px rgba(245,179,1,.55)); }
   .psi { width: 28px; height: 28px; flex: none; display: grid; place-items: center; }
   .psi img, .psi > svg { width: 100%; height: 100%; object-fit: contain; }
   .ps .psi > svg:not([fill]) { stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -445,6 +452,15 @@
     if (/jockey|block|intercept|anticipate|tackle|bruiser/.test(s)) return "defend";
     return "phys";
   }
+  var STAR = '<svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7-6.3-3.6-6.3 3.6 1.5-7L2 9.3l7-.8z"/></svg>';
+  function stars(n) {
+    n = Math.max(0, Math.min(5, parseInt(n, 10) || 0));
+    var o = '';
+    for (var i = 1; i <= 5; i++) o += i <= n ? STAR.replace('<svg', '<svg class="on"') : STAR;
+    return '<span class="stars" aria-label="' + n + ' из 5">' + o + '</span>';
+  }
+  var ICON_WF = '<svg class="k" viewBox="0 0 24 24"><path d="M5 15c0-3 1-6 3-9h4l1 4 5 2c2 1 3 2 3 4v2H5z"/><path d="M9 17v2M13 17v2M17 17v2"/></svg>';
+  var ICON_SM = '<svg class="k" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 1.8 1.8.7-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7z"/></svg>';
   function playerHtml(pl) {
     var six = [["PAC", "pac"], ["SHO", "sho"], ["PAS", "pas"], ["DRI", "dri"], ["DEF", "def"], ["PHY", "phy"]].map(function (x) {
       return '<div><b>' + (pl[x[1]] != null ? pl[x[1]] : "—") + '</b><span>' + x[0] + '</span></div>';
@@ -483,13 +499,14 @@
     }).join('');
     var facts = [];
     if (pl.rarity) facts.push(esc(pl.rarity));
-    if (pl.weak_foot) facts.push('Слабая нога ' + pl.weak_foot + '★');
-    if (pl.skill_moves) facts.push('Финты ' + pl.skill_moves + '★');
     if (pl.foot) facts.push(pl.foot === "Left" ? 'Левая нога' : 'Правая нога');
     if (pl.rating) facts.unshift(pl.rating + ' ' + esc(pl.position || ""));
     return '<section class="panel"><h3>Игрок</h3>' +
       (pl.card_image ? '<div class="cardstage">' + imgTag(pl.card_image, "cardimg") + '</div>' : '') +
-      '<div class="plmain"><div class="plname">' + esc(pl.name) + '</div><div class="row facts">' + facts.map(function (f) { return '<span class="chip">' + f + '</span>'; }).join('') + '</div></div>' +
+      '<div class="plmain"><div class="plname">' + esc(pl.name) + '</div><div class="row facts">' + facts.map(function (f) { return '<span class="chip">' + f + '</span>'; }).join('') + '</div>' +
+      ((pl.weak_foot || pl.skill_moves) ? '<div class="skl">' +
+        (pl.weak_foot ? '<span class="sk" title="Слабая нога">' + ICON_WF + stars(pl.weak_foot) + '</span>' : '') +
+        (pl.skill_moves ? '<span class="sk" title="Финты">' + ICON_SM + stars(pl.skill_moves) + '</span>' : '') + '</div>' : '') + '</div>' +
       '<div class="six">' + six + '</div></section>' +
       (styles ? '<section class="panel"><h3>Стили игры</h3><div class="psg">' + styles + '</div></section>' : '') +
       (groups ? '<section class="panel"><h3>Характеристики</h3><div class="groups">' + groups + '</div></section>' : '') +
