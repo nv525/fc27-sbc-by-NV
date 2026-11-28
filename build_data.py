@@ -38,7 +38,14 @@ def round50(build):
 
 
 # общий коэффициент цены ПК к консоли: медиана по SBC, где есть обе цены (для SBC, где цена ПК не прочиталась)
-ratios = sorted(s["pc_total"] / s["console_total"] for s in raw["sbcs"] if s.get("console_total") and s.get("pc_total"))
+def ratio_of(s):
+    """Отношение цены ПК к консоли; всё вне разумного диапазона считаем ошибкой разбора."""
+    con, pc = s.get("console_total"), s.get("pc_total")
+    r = pc / con if con and pc else None
+    return r if r and 0.6 <= r <= 1.6 else None
+
+
+ratios = sorted(r for r in (ratio_of(s) for s in raw["sbcs"]) if r)
 GLOBAL_RATIO = ratios[len(ratios) // 2] if ratios else 1.0
 
 
@@ -88,9 +95,8 @@ for s in raw["sbcs"]:
             "fast": solve(cards, s["score"], mr, "fast"),
         }
     if "pc" not in out["platforms"] and "console" in out["platforms"]:
-        con, pc = s.get("console_total"), s.get("pc_total")
         base = item["builds"]["console"]
-        r = pc / con if con and pc else GLOBAL_RATIO
+        r = ratio_of(s) or GLOBAL_RATIO
         item["builds"]["pc"] = {m: scaled(b, r) for m, b in base.items()}
     for per_platform in item["builds"].values():
         for key, b in (per_platform or {}).items():
