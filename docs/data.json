@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:00+00:00",
+ "updated": "2026-12-04T03:00+00:00",
  "platforms": [
   "console",
   "pc"
@@ -14,11 +14,11 @@
    "score": 1000,
    "min_rating": 0,
    "image": "https://futmind.com/image-generator/sbc/7.png",
-   "expires": "3181 Days 18 Hours",
+   "expires": "3181 Days 13 Hours",
    "notes": [],
-   "order": 59,
+   "order": 55,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2035-08-20T19:38+00:00",
+   "expires_at": "2035-08-20T17:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -35,47 +35,61 @@
         "qty": 1
        },
        {
-        "rating": 83,
+        "rating": 81,
         "rarity": "Common",
-        "score": 410,
+        "score": 280,
         "price": 650,
         "qty": 1
        }
       ],
       "cost": 1350,
-      "score": 1240,
-      "surplus": 240,
+      "score": 1110,
+      "surplus": 110,
       "players": 2
      },
      "optimal": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 1100,
-      "players": 1
+      "cost": 1350,
+      "score": 1110,
+      "surplus": 110,
+      "players": 2
      },
      "fast": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 1100,
-      "players": 1
+      "cost": 1350,
+      "score": 1110,
+      "surplus": 110,
+      "players": 2
      }
     },
     "pc": {
@@ -89,49 +103,63 @@
         "qty": 1
        },
        {
-        "rating": 83,
+        "rating": 81,
         "rarity": "Common",
-        "score": 410,
+        "score": 280,
         "price": 650,
         "qty": 1
        }
       ],
       "cost": 1350,
-      "score": 1240,
-      "surplus": 240,
+      "score": 1110,
+      "surplus": 110,
       "players": 2,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 1100,
-      "players": 1,
+      "cost": 1350,
+      "score": 1110,
+      "surplus": 110,
+      "players": 2,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 1100,
-      "players": 1,
+      "cost": 1350,
+      "score": 1110,
+      "surplus": 110,
+      "players": 2,
       "estimate": true
      }
     }
@@ -143,11 +171,11 @@
    "score": 500,
    "min_rating": 0,
    "image": "https://futmind.com/image-generator/sbc/8.png",
-   "expires": "3181 Days 18 Hours",
+   "expires": "3181 Days 13 Hours",
    "notes": [],
-   "order": 58,
+   "order": 54,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2035-08-20T19:38+00:00",
+   "expires_at": "2035-08-20T17:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -258,11 +286,11 @@
    "score": 1250,
    "min_rating": 0,
    "image": "https://futmind.com/image-generator/sbc/9.png",
-   "expires": "3181 Days 17 Hours",
+   "expires": "3181 Days 13 Hours",
    "notes": [],
-   "order": 57,
+   "order": 53,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2035-08-20T18:38+00:00",
+   "expires_at": "2035-08-20T17:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -287,32 +315,32 @@
      "optimal": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 850,
-      "players": 1
+      "cost": 1400,
+      "score": 1660,
+      "surplus": 410,
+      "players": 2
      },
      "fast": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 850,
-      "players": 1
+      "cost": 1400,
+      "score": 1660,
+      "surplus": 410,
+      "players": 2
      }
     },
     "pc": {
@@ -335,33 +363,33 @@
      "optimal": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 850,
-      "players": 1,
+      "cost": 1400,
+      "score": 1660,
+      "surplus": 410,
+      "players": 2,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 2000,
-      "score": 2100,
-      "surplus": 850,
-      "players": 1,
+      "cost": 1400,
+      "score": 1660,
+      "surplus": 410,
+      "players": 2,
       "estimate": true
      }
     }
@@ -373,11 +401,11 @@
    "score": 4000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/20.png",
-   "expires": "3192 Days 18 Hours",
+   "expires": "3192 Days 13 Hours",
    "notes": [],
-   "order": 56,
+   "order": 52,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2035-08-31T19:38+00:00",
+   "expires_at": "2035-08-31T17:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -405,11 +433,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 100,
       "players": 1
@@ -420,11 +448,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 100,
       "players": 1
@@ -453,11 +481,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 100,
       "players": 1,
@@ -469,11 +497,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 100,
       "players": 1,
@@ -488,11 +516,11 @@
    "score": 5000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/91.png",
-   "expires": "2 Days 23 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 46,
+   "order": 42,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-07T00:38+00:00",
+   "expires_at": "2026-12-06T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -509,16 +537,16 @@
         "qty": 6
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
         "qty": 1
        }
       ],
       "cost": 4400,
-      "score": 5015,
-      "surplus": 15,
+      "score": 5000,
+      "surplus": 0,
       "players": 7
      },
      "optimal": {
@@ -527,11 +555,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1
@@ -542,11 +570,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1
@@ -563,16 +591,16 @@
         "qty": 6
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
         "qty": 1
        }
       ],
       "cost": 4400,
-      "score": 5015,
-      "surplus": 15,
+      "score": 5000,
+      "surplus": 0,
       "players": 7,
       "estimate": true
      },
@@ -582,11 +610,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1,
@@ -598,11 +626,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1,
@@ -617,11 +645,11 @@
    "score": 5000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/92.png",
-   "expires": "2 Days 18 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 45,
+   "order": 41,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-06T19:38+00:00",
+   "expires_at": "2026-12-06T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -638,16 +666,16 @@
         "qty": 6
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
         "qty": 1
        }
       ],
       "cost": 4400,
-      "score": 5015,
-      "surplus": 15,
+      "score": 5000,
+      "surplus": 0,
       "players": 7
      },
      "optimal": {
@@ -656,11 +684,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1
@@ -671,11 +699,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1
@@ -692,16 +720,16 @@
         "qty": 6
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
         "qty": 1
        }
       ],
       "cost": 4400,
-      "score": 5015,
-      "surplus": 15,
+      "score": 5000,
+      "surplus": 0,
       "players": 7,
       "estimate": true
      },
@@ -711,11 +739,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1,
@@ -727,11 +755,11 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 1
        }
       ],
-      "cost": 6100,
+      "cost": 7900,
       "score": 5500,
       "surplus": 500,
       "players": 1,
@@ -746,11 +774,11 @@
    "score": 9000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/93.png",
-   "expires": "2 Days 19 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 44,
+   "order": 40,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-06T20:38+00:00",
+   "expires_at": "2026-12-06T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -778,7 +806,7 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 2
        },
        {
@@ -789,7 +817,7 @@
         "qty": 1
        }
       ],
-      "cost": 8700,
+      "cost": 12300,
       "score": 9030,
       "surplus": 30,
       "players": 3
@@ -797,23 +825,23 @@
      "fast": {
       "lines": [
        {
-        "rating": 87,
+        "rating": 88,
         "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
+        "score": 8300,
+        "price": 12750,
         "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10100,
-      "score": 9600,
-      "surplus": 600,
+      "cost": 13450,
+      "score": 9130,
+      "surplus": 130,
       "players": 2
      }
     },
@@ -840,7 +868,7 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 2
        },
        {
@@ -851,7 +879,7 @@
         "qty": 1
        }
       ],
-      "cost": 8700,
+      "cost": 12300,
       "score": 9030,
       "surplus": 30,
       "players": 3,
@@ -860,23 +888,23 @@
      "fast": {
       "lines": [
        {
-        "rating": 87,
+        "rating": 88,
         "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
+        "score": 8300,
+        "price": 12750,
         "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10100,
-      "score": 9600,
-      "surplus": 600,
+      "cost": 13450,
+      "score": 9130,
+      "surplus": 130,
       "players": 2,
       "estimate": true
      }
@@ -889,11 +917,11 @@
    "score": 6000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/94.png",
-   "expires": "2 Days 18 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 43,
+   "order": 39,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-06T19:38+00:00",
+   "expires_at": "2026-12-06T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -903,10 +931,32 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 7
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
+       }
+      ],
+      "cost": 5550,
+      "score": 6090,
+      "surplus": 90,
+      "players": 8
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
         "qty": 1
        },
        {
@@ -914,60 +964,68 @@
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 5
-       }
-      ],
-      "cost": 5500,
-      "score": 6250,
-      "surplus": 250,
-      "players": 6
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
         "qty": 1
        }
       ],
-      "cost": 6000,
-      "score": 6200,
-      "surplus": 200,
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
       "players": 2
      },
      "fast": {
       "lines": [
        {
-        "rating": 88,
+        "rating": 87,
         "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
+        "score": 5500,
+        "price": 7900,
+        "qty": 1
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10750,
-      "score": 8300,
-      "surplus": 2300,
-      "players": 1
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
+      "players": 2
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 7
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
+       }
+      ],
+      "cost": 5550,
+      "score": 6090,
+      "surplus": 90,
+      "players": 8,
+      "estimate": true
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
         "qty": 1
        },
        {
@@ -975,52 +1033,36 @@
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 5
-       }
-      ],
-      "cost": 5500,
-      "score": 6250,
-      "surplus": 250,
-      "players": 6,
-      "estimate": true
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
         "qty": 1
        }
       ],
-      "cost": 6000,
-      "score": 6200,
-      "surplus": 200,
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
       "players": 2,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 88,
+        "rating": 87,
         "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
+        "score": 5500,
+        "price": 7900,
+        "qty": 1
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10750,
-      "score": 8300,
-      "surplus": 2300,
-      "players": 1,
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
+      "players": 2,
       "estimate": true
      }
     }
@@ -1032,11 +1074,11 @@
    "score": 3000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/99.png",
-   "expires": "2 Days 19 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 42,
+   "order": 38,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-06T20:38+00:00",
+   "expires_at": "2026-12-06T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -1064,11 +1106,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 1100,
       "players": 1
@@ -1076,17 +1118,17 @@
      "fast": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 4
        }
       ],
-      "cost": 4000,
-      "score": 4100,
-      "surplus": 1100,
-      "players": 1
+      "cost": 2800,
+      "score": 3320,
+      "surplus": 320,
+      "players": 4
      }
     },
     "pc": {
@@ -1112,11 +1154,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 1100,
       "players": 1,
@@ -1125,17 +1167,17 @@
      "fast": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 4
        }
       ],
-      "cost": 4000,
-      "score": 4100,
-      "surplus": 1100,
-      "players": 1,
+      "cost": 2800,
+      "score": 3320,
+      "surplus": 320,
+      "players": 4,
       "estimate": true
      }
     }
@@ -1147,11 +1189,11 @@
    "score": 3000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/100.png",
-   "expires": "2 Days 19 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 41,
+   "order": 37,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-06T20:38+00:00",
+   "expires_at": "2026-12-06T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -1179,11 +1221,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 1100,
       "players": 1
@@ -1191,17 +1233,17 @@
      "fast": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 4
        }
       ],
-      "cost": 4000,
-      "score": 4100,
-      "surplus": 1100,
-      "players": 1
+      "cost": 2800,
+      "score": 3320,
+      "surplus": 320,
+      "players": 4
      }
     },
     "pc": {
@@ -1227,11 +1269,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 4000,
+      "cost": 5800,
       "score": 4100,
       "surplus": 1100,
       "players": 1,
@@ -1240,17 +1282,17 @@
      "fast": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 4
        }
       ],
-      "cost": 4000,
-      "score": 4100,
-      "surplus": 1100,
-      "players": 1,
+      "cost": 2800,
+      "score": 3320,
+      "surplus": 320,
+      "players": 4,
       "estimate": true
      }
     }
@@ -1262,11 +1304,11 @@
    "score": 14000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/121.png",
-   "expires": "24 Days 18 Hours",
+   "expires": "24 Days 13 Hours",
    "notes": [],
-   "order": 35,
+   "order": 31,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-28T19:38+00:00",
+   "expires_at": "2026-12-28T17:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -1590,45 +1632,59 @@
      "optimal": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 3
+        "price": 5800,
+        "qty": 1
        },
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 14000,
-      "score": 14400,
-      "surplus": 400,
+      "cost": 19950,
+      "score": 14060,
+      "surplus": 60,
       "players": 4
      },
      "fast": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
+        "price": 7900,
+        "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 81,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 16200,
-      "score": 15100,
-      "surplus": 1100,
+      "cost": 21300,
+      "score": 14080,
+      "surplus": 80,
       "players": 3
      }
     },
@@ -1652,46 +1708,60 @@
      "optimal": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 3
+        "price": 5800,
+        "qty": 1
        },
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 14000,
-      "score": 14400,
-      "surplus": 400,
+      "cost": 19950,
+      "score": 14060,
+      "surplus": 60,
       "players": 4,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
+        "price": 7900,
+        "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 81,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 16200,
-      "score": 15100,
-      "surplus": 1100,
+      "cost": 21300,
+      "score": 14080,
+      "surplus": 80,
       "players": 3,
       "estimate": true
      }
@@ -1704,11 +1774,11 @@
    "score": 5200000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/128.png",
-   "expires": "3 Days 20 Hours",
+   "expires": "3 Days 13 Hours",
    "notes": [],
-   "order": 36,
+   "order": 32,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-07T21:38+00:00",
+   "expires_at": "2026-12-07T17:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -2065,16 +2135,23 @@
         "qty": 6265
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
+        "price": 350,
+        "qty": 1
+       },
+       {
+        "rating": 62,
+        "rarity": "Common",
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 1
        }
       ],
-      "cost": 4385900,
-      "score": 5200020,
-      "surplus": 20,
+      "cost": 4386050,
+      "score": 5200005,
+      "surplus": 5,
       "players": 6267
      },
      "optimal": {
@@ -2083,21 +2160,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 944
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 1267
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 5074100,
+      "cost": 7469200,
       "score": 5200200,
       "surplus": 200,
-      "players": 1268
+      "players": 946
      },
      "fast": {
       "lines": [
@@ -2105,21 +2182,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 472
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 1
+        "price": 12750,
+        "qty": 624
        }
       ],
-      "cost": 8270750,
-      "score": 5200300,
-      "surplus": 300,
-      "players": 473
+      "cost": 7994500,
+      "score": 5201200,
+      "surplus": 1200,
+      "players": 626
      }
     },
     "pc": {
@@ -2133,16 +2210,23 @@
         "qty": 6265
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
+        "price": 350,
+        "qty": 1
+       },
+       {
+        "rating": 62,
+        "rarity": "Common",
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 1
        }
       ],
-      "cost": 4385900,
-      "score": 5200020,
-      "surplus": 20,
+      "cost": 4386050,
+      "score": 5200005,
+      "surplus": 5,
       "players": 6267,
       "estimate": true
      },
@@ -2152,21 +2236,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 944
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 1267
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 5074100,
+      "cost": 7469200,
       "score": 5200200,
       "surplus": 200,
-      "players": 1268,
+      "players": 946,
       "estimate": true
      },
      "fast": {
@@ -2175,21 +2259,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 472
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 1
+        "price": 12750,
+        "qty": 624
        }
       ],
-      "cost": 8270750,
-      "score": 5200300,
-      "surplus": 300,
-      "players": 473,
+      "cost": 7994500,
+      "score": 5201200,
+      "surplus": 1200,
+      "players": 626,
       "estimate": true
      }
     }
@@ -2201,11 +2285,11 @@
    "score": 17000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/148.png",
-   "expires": "7 Days 13 Hours",
+   "expires": "7 Days 8 Hours",
    "notes": [],
-   "order": 32,
+   "order": 28,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-11T14:38+00:00",
+   "expires_at": "2026-12-11T12:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -2520,33 +2604,26 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 18
+        "qty": 21
        }
       ],
-      "cost": 14600,
-      "score": 17040,
-      "surplus": 40,
-      "players": 19
+      "cost": 14700,
+      "score": 17430,
+      "surplus": 430,
+      "players": 21
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 4
+        "score": 5500,
+        "price": 7900,
+        "qty": 3
        },
        {
         "rating": 84,
@@ -2556,66 +2633,59 @@
         "qty": 1
        }
       ],
-      "cost": 16700,
-      "score": 17230,
-      "surplus": 230,
-      "players": 5
+      "cost": 24400,
+      "score": 17330,
+      "surplus": 330,
+      "players": 4
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 1
-       },
-       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 2
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 28250,
-      "score": 19300,
-      "surplus": 2300,
-      "players": 2
+      "cost": 26200,
+      "score": 17430,
+      "surplus": 430,
+      "players": 3
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 18
+        "qty": 21
        }
       ],
-      "cost": 14600,
-      "score": 17040,
-      "surplus": 40,
-      "players": 19,
+      "cost": 14700,
+      "score": 17430,
+      "surplus": 430,
+      "players": 21,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 4
+        "score": 5500,
+        "price": 7900,
+        "qty": 3
        },
        {
         "rating": 84,
@@ -2625,33 +2695,33 @@
         "qty": 1
        }
       ],
-      "cost": 16700,
-      "score": 17230,
-      "surplus": 230,
-      "players": 5,
+      "cost": 24400,
+      "score": 17330,
+      "surplus": 330,
+      "players": 4,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 1
-       },
-       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 2
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 28250,
-      "score": 19300,
-      "surplus": 2300,
-      "players": 2,
+      "cost": 26200,
+      "score": 17430,
+      "surplus": 430,
+      "players": 3,
       "estimate": true
      }
     }
@@ -2663,11 +2733,11 @@
    "score": 12000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/149.png",
-   "expires": "18 Days 16 Hours",
+   "expires": "18 Days 11 Hours",
    "notes": [],
-   "order": 28,
+   "order": 24,
    "first_seen": "2026-11-24T15:59+00:00",
-   "expires_at": "2026-12-22T17:38+00:00",
+   "expires_at": "2026-12-22T15:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -2905,24 +2975,17 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 12
+        "qty": 15
        }
       ],
-      "cost": 10400,
-      "score": 12060,
-      "surplus": 60,
-      "players": 13
+      "cost": 10500,
+      "score": 12450,
+      "surplus": 450,
+      "players": 15
      },
      "optimal": {
       "lines": [
@@ -2930,11 +2993,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 12000,
+      "cost": 17400,
       "score": 12300,
       "surplus": 300,
       "players": 3
@@ -2945,18 +3008,18 @@
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 14750,
+      "cost": 18550,
       "score": 12400,
       "surplus": 400,
       "players": 2
@@ -2966,24 +3029,17 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 12
+        "qty": 15
        }
       ],
-      "cost": 10400,
-      "score": 12060,
-      "surplus": 60,
-      "players": 13,
+      "cost": 10500,
+      "score": 12450,
+      "surplus": 450,
+      "players": 15,
       "estimate": true
      },
      "optimal": {
@@ -2992,11 +3048,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 12000,
+      "cost": 17400,
       "score": 12300,
       "surplus": 300,
       "players": 3,
@@ -3008,18 +3064,18 @@
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 14750,
+      "cost": 18550,
       "score": 12400,
       "surplus": 400,
       "players": 2,
@@ -3034,11 +3090,11 @@
    "score": 23000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/152.png",
-   "expires": "6 Days 13 Hours",
+   "expires": "6 Days 9 Hours",
    "notes": [],
-   "order": 34,
+   "order": 30,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-10T14:38+00:00",
+   "expires_at": "2026-12-10T13:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -3336,18 +3392,18 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 24200,
+      "cost": 33200,
       "score": 23300,
       "surplus": 300,
       "players": 5
@@ -3358,25 +3414,25 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 32250,
+      "cost": 37800,
       "score": 23400,
       "surplus": 400,
       "players": 3
@@ -3405,18 +3461,18 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 24200,
+      "cost": 33200,
       "score": 23300,
       "surplus": 300,
       "players": 5,
@@ -3428,25 +3484,25 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 32250,
+      "cost": 37800,
       "score": 23400,
       "surplus": 400,
       "players": 3,
@@ -3461,11 +3517,11 @@
    "score": 12000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/154.png",
-   "expires": "6 Days 16 Hours",
+   "expires": "6 Days 11 Hours",
    "notes": [],
-   "order": 33,
+   "order": 29,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-10T17:38+00:00",
+   "expires_at": "2026-12-10T15:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -3745,24 +3801,17 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 12
+        "qty": 15
        }
       ],
-      "cost": 10400,
-      "score": 12060,
-      "surplus": 60,
-      "players": 13
+      "cost": 10500,
+      "score": 12450,
+      "surplus": 450,
+      "players": 15
      },
      "optimal": {
       "lines": [
@@ -3770,11 +3819,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 12000,
+      "cost": 17400,
       "score": 12300,
       "surplus": 300,
       "players": 3
@@ -3785,18 +3834,18 @@
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 14750,
+      "cost": 18550,
       "score": 12400,
       "surplus": 400,
       "players": 2
@@ -3806,24 +3855,17 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 12
+        "qty": 15
        }
       ],
-      "cost": 10400,
-      "score": 12060,
-      "surplus": 60,
-      "players": 13,
+      "cost": 10500,
+      "score": 12450,
+      "surplus": 450,
+      "players": 15,
       "estimate": true
      },
      "optimal": {
@@ -3832,11 +3874,11 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 12000,
+      "cost": 17400,
       "score": 12300,
       "surplus": 300,
       "players": 3,
@@ -3848,18 +3890,18 @@
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 14750,
+      "cost": 18550,
       "score": 12400,
       "surplus": 400,
       "players": 2,
@@ -3874,11 +3916,11 @@
    "score": 380000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/155.png",
-   "expires": "17 Days 14 Hours",
+   "expires": "14 Days 21 Hours",
    "notes": [],
-   "order": 18,
+   "order": 15,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-21T15:38+00:00",
+   "expires_at": "2026-12-19T01:08+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -4239,43 +4281,50 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
+        "price": 7900,
+        "qty": 69
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       }
+      ],
+      "cost": 545800,
+      "score": 380330,
+      "surplus": 330,
+      "players": 70
+     },
+     "fast": {
+      "lines": [
+       {
+        "rating": 89,
+        "rarity": "Common",
+        "score": 11000,
+        "price": 19250,
+        "qty": 1
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 44
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 90
+        "price": 5800,
+        "qty": 1
        }
       ],
-      "cost": 372200,
-      "score": 380000,
-      "surplus": 0,
-      "players": 92
-     },
-     "fast": {
-      "lines": [
-       {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 2
-       },
-       {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 32
-       }
-      ],
-      "cost": 612000,
-      "score": 380000,
-      "surplus": 0,
-      "players": 34
+      "cost": 586050,
+      "score": 380300,
+      "surplus": 300,
+      "players": 46
      }
     },
     "pc": {
@@ -4301,44 +4350,51 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
+        "price": 7900,
+        "qty": 69
        },
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 90
+        "score": 830,
+        "price": 700,
+        "qty": 1
        }
       ],
-      "cost": 372200,
-      "score": 380000,
-      "surplus": 0,
-      "players": 92,
+      "cost": 545800,
+      "score": 380330,
+      "surplus": 330,
+      "players": 70,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 2
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 32
+        "price": 19250,
+        "qty": 1
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 44
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
+        "qty": 1
        }
       ],
-      "cost": 612000,
-      "score": 380000,
-      "surplus": 0,
-      "players": 34,
+      "cost": 586050,
+      "score": 380300,
+      "surplus": 300,
+      "players": 46,
       "estimate": true
      }
     }
@@ -4350,11 +4406,11 @@
    "score": 6500,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/160.png",
-   "expires": "4 Days 17 Hours",
+   "expires": "4 Days 14 Hours",
    "notes": [],
-   "order": 37,
+   "order": 33,
    "first_seen": "2026-11-24T18:52+00:00",
-   "expires_at": "2026-12-08T18:38+00:00",
+   "expires_at": "2026-12-08T18:08+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -4382,43 +4438,50 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        },
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
-        "rating": 83,
-        "rarity": "Common",
-        "score": 410,
-        "price": 650,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 3
        }
       ],
-      "cost": 6650,
-      "score": 6610,
-      "surplus": 110,
-      "players": 3
+      "cost": 7900,
+      "score": 6590,
+      "surplus": 90,
+      "players": 4
      },
      "fast": {
       "lines": [
        {
-        "rating": 88,
+        "rating": 87,
         "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
+        "score": 5500,
+        "price": 7900,
+        "qty": 1
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 10750,
-      "score": 8300,
-      "surplus": 1800,
-      "players": 1
+      "cost": 9250,
+      "score": 6610,
+      "surplus": 110,
+      "players": 3
      }
     },
     "pc": {
@@ -4444,44 +4507,51 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        },
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
-        "rating": 83,
-        "rarity": "Common",
-        "score": 410,
-        "price": 650,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 3
        }
       ],
-      "cost": 6650,
-      "score": 6610,
-      "surplus": 110,
-      "players": 3,
+      "cost": 7900,
+      "score": 6590,
+      "surplus": 90,
+      "players": 4,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 88,
+        "rating": 87,
         "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
+        "score": 5500,
+        "price": 7900,
+        "qty": 1
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
+        "qty": 1
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 10750,
-      "score": 8300,
-      "surplus": 1800,
-      "players": 1,
+      "cost": 9250,
+      "score": 6610,
+      "surplus": 110,
+      "players": 3,
       "estimate": true
      }
     }
@@ -4493,11 +4563,11 @@
    "score": 9000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/161.png",
-   "expires": "4 Days 17 Hours",
+   "expires": "4 Days 14 Hours",
    "notes": [],
-   "order": 39,
+   "order": 35,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-08T18:38+00:00",
+   "expires_at": "2026-12-08T18:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -4525,7 +4595,7 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 2
        },
        {
@@ -4536,7 +4606,7 @@
         "qty": 1
        }
       ],
-      "cost": 8700,
+      "cost": 12300,
       "score": 9030,
       "surplus": 30,
       "players": 3
@@ -4544,23 +4614,23 @@
      "fast": {
       "lines": [
        {
-        "rating": 87,
+        "rating": 88,
         "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
+        "score": 8300,
+        "price": 12750,
         "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10100,
-      "score": 9600,
-      "surplus": 600,
+      "cost": 13450,
+      "score": 9130,
+      "surplus": 130,
       "players": 2
      }
     },
@@ -4587,7 +4657,7 @@
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 2
        },
        {
@@ -4598,7 +4668,7 @@
         "qty": 1
        }
       ],
-      "cost": 8700,
+      "cost": 12300,
       "score": 9030,
       "surplus": 30,
       "players": 3,
@@ -4607,23 +4677,23 @@
      "fast": {
       "lines": [
        {
-        "rating": 87,
+        "rating": 88,
         "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
+        "score": 8300,
+        "price": 12750,
         "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 84,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10100,
-      "score": 9600,
-      "surplus": 600,
+      "cost": 13450,
+      "score": 9130,
+      "surplus": 130,
       "players": 2,
       "estimate": true
      }
@@ -4636,11 +4706,11 @@
    "score": 6000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/164.png",
-   "expires": "17 Days 57 Hours",
+   "expires": "14 Days 24 Hours",
    "notes": [],
-   "order": 15,
+   "order": 12,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-23T10:39+00:00",
+   "expires_at": "2026-12-19T04:09+00:00",
    "reward": {
     "kind": "pick",
     "player": null
@@ -4650,10 +4720,32 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 7
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
+       }
+      ],
+      "cost": 5550,
+      "score": 6090,
+      "surplus": 90,
+      "players": 8
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
         "qty": 1
        },
        {
@@ -4661,60 +4753,68 @@
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 5
-       }
-      ],
-      "cost": 5500,
-      "score": 6250,
-      "surplus": 250,
-      "players": 6
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
         "qty": 1
        }
       ],
-      "cost": 6000,
-      "score": 6200,
-      "surplus": 200,
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
       "players": 2
      },
      "fast": {
       "lines": [
        {
-        "rating": 88,
+        "rating": 87,
         "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
+        "score": 5500,
+        "price": 7900,
+        "qty": 1
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10750,
-      "score": 8300,
-      "surplus": 2300,
-      "players": 1
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
+      "players": 2
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 7
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
+       }
+      ],
+      "cost": 5550,
+      "score": 6090,
+      "surplus": 90,
+      "players": 8,
+      "estimate": true
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
         "qty": 1
        },
        {
@@ -4722,52 +4822,36 @@
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 5
-       }
-      ],
-      "cost": 5500,
-      "score": 6250,
-      "surplus": 250,
-      "players": 6,
-      "estimate": true
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
         "qty": 1
        }
       ],
-      "cost": 6000,
-      "score": 6200,
-      "surplus": 200,
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
       "players": 2,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 88,
+        "rating": 87,
         "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
+        "score": 5500,
+        "price": 7900,
+        "qty": 1
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 10750,
-      "score": 8300,
-      "surplus": 2300,
-      "players": 1,
+      "cost": 8600,
+      "score": 6330,
+      "surplus": 330,
+      "players": 2,
       "estimate": true
      }
     }
@@ -4779,11 +4863,11 @@
    "score": 420000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/169.png",
-   "expires": "7 Days 19 Hours",
+   "expires": "7 Days 14 Hours",
    "notes": [],
-   "order": 54,
+   "order": 50,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-11T20:39+00:00",
+   "expires_at": "2026-12-11T18:09+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -5133,39 +5217,39 @@
         "qty": 506
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
         "qty": 1
        }
       ],
       "cost": 354400,
-      "score": 420015,
-      "surplus": 15,
+      "score": 420000,
+      "surplus": 0,
       "players": 507
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 102
+        "score": 5500,
+        "price": 7900,
+        "qty": 76
        },
        {
         "rating": 85,
         "rarity": "Common",
         "score": 2100,
-        "price": 2000,
+        "price": 2900,
         "qty": 1
        }
       ],
-      "cost": 410000,
-      "score": 420300,
-      "surplus": 300,
-      "players": 103
+      "cost": 603300,
+      "score": 420100,
+      "surplus": 100,
+      "players": 77
      },
      "fast": {
       "lines": [
@@ -5173,21 +5257,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 36
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 3
+        "price": 12750,
+        "qty": 48
        }
       ],
-      "cost": 662250,
-      "score": 420900,
-      "surplus": 900,
-      "players": 39
+      "cost": 650500,
+      "score": 420400,
+      "surplus": 400,
+      "players": 50
      }
     },
     "pc": {
@@ -5201,40 +5285,40 @@
         "qty": 506
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
         "qty": 1
        }
       ],
       "cost": 354400,
-      "score": 420015,
-      "surplus": 15,
+      "score": 420000,
+      "surplus": 0,
       "players": 507,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 102
+        "score": 5500,
+        "price": 7900,
+        "qty": 76
        },
        {
         "rating": 85,
         "rarity": "Common",
         "score": 2100,
-        "price": 2000,
+        "price": 2900,
         "qty": 1
        }
       ],
-      "cost": 410000,
-      "score": 420300,
-      "surplus": 300,
-      "players": 103,
+      "cost": 603300,
+      "score": 420100,
+      "surplus": 100,
+      "players": 77,
       "estimate": true
      },
      "fast": {
@@ -5243,21 +5327,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 36
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 3
+        "price": 12750,
+        "qty": 48
        }
       ],
-      "cost": 662250,
-      "score": 420900,
-      "surplus": 900,
-      "players": 39,
+      "cost": 650500,
+      "score": 420400,
+      "surplus": 400,
+      "players": 50,
       "estimate": true
      }
     }
@@ -5269,11 +5353,11 @@
    "score": 270000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/171.png",
-   "expires": "8 Days 19 Hours",
+   "expires": "8 Days 14 Hours",
    "notes": [],
-   "order": 30,
+   "order": 26,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-12T20:39+00:00",
+   "expires_at": "2026-12-12T18:09+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -5609,124 +5693,138 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 325
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
+       }
+      ],
+      "cost": 228150,
+      "score": 270030,
+      "surplus": 30,
+      "players": 326
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 49
        },
        {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 323
+        "qty": 1
        }
       ],
-      "cost": 228100,
-      "score": 270190,
-      "surplus": 190,
-      "players": 324
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 66
-       }
-      ],
-      "cost": 264000,
-      "score": 270600,
-      "surplus": 600,
-      "players": 66
+      "cost": 387800,
+      "score": 270330,
+      "surplus": 330,
+      "players": 50
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 2
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 22
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 30
        }
       ],
-      "cost": 437000,
-      "score": 270000,
-      "surplus": 0,
-      "players": 24
+      "cost": 421000,
+      "score": 271000,
+      "surplus": 1000,
+      "players": 32
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 325
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
+       }
+      ],
+      "cost": 228150,
+      "score": 270030,
+      "surplus": 30,
+      "players": 326,
+      "estimate": true
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 49
        },
        {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 323
+        "qty": 1
        }
       ],
-      "cost": 228100,
-      "score": 270190,
-      "surplus": 190,
-      "players": 324,
-      "estimate": true
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 66
-       }
-      ],
-      "cost": 264000,
-      "score": 270600,
-      "surplus": 600,
-      "players": 66,
+      "cost": 387800,
+      "score": 270330,
+      "surplus": 330,
+      "players": 50,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 2
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 22
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 30
        }
       ],
-      "cost": 437000,
-      "score": 270000,
-      "surplus": 0,
-      "players": 24,
+      "cost": 421000,
+      "score": 271000,
+      "surplus": 1000,
+      "players": 32,
       "estimate": true
      }
     }
@@ -5738,11 +5836,11 @@
    "score": 375000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/189.png",
-   "expires": "7 Days 18 Hours",
+   "expires": "7 Days 14 Hours",
    "notes": [],
-   "order": 31,
+   "order": 27,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-11T19:39+00:00",
+   "expires_at": "2026-12-11T18:09+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -6094,46 +6192,46 @@
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 66
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 91
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "price": 5800,
+        "qty": 3
        }
       ],
-      "cost": 366000,
-      "score": 375200,
-      "surplus": 200,
-      "players": 92
+      "cost": 538800,
+      "score": 375300,
+      "surplus": 300,
+      "players": 69
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 4
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 29
+        "price": 19250,
+        "qty": 1
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 44
        }
       ],
-      "cost": 611500,
-      "score": 375000,
-      "surplus": 0,
-      "players": 33
+      "cost": 580250,
+      "score": 376200,
+      "surplus": 1200,
+      "players": 45
      }
     },
     "pc": {
@@ -6156,47 +6254,47 @@
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 66
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 91
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "price": 5800,
+        "qty": 3
        }
       ],
-      "cost": 366000,
-      "score": 375200,
-      "surplus": 200,
-      "players": 92,
+      "cost": 538800,
+      "score": 375300,
+      "surplus": 300,
+      "players": 69,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 4
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 29
+        "price": 19250,
+        "qty": 1
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 44
        }
       ],
-      "cost": 611500,
-      "score": 375000,
-      "surplus": 0,
-      "players": 33,
+      "cost": 580250,
+      "score": 376200,
+      "surplus": 1200,
+      "players": 45,
       "estimate": true
      }
     }
@@ -6208,11 +6306,11 @@
    "score": 23000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/196.png",
-   "expires": "17 Days 19 Hours",
+   "expires": "14 Days 24 Hours",
    "notes": [],
-   "order": 14,
+   "order": 11,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-21T20:39+00:00",
+   "expires_at": "2026-12-19T04:09+00:00",
    "reward": {
     "kind": "pick",
     "player": null
@@ -6240,18 +6338,18 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 24200,
+      "cost": 33200,
       "score": 23300,
       "surplus": 300,
       "players": 5
@@ -6262,25 +6360,25 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 32250,
+      "cost": 37800,
       "score": 23400,
       "surplus": 400,
       "players": 3
@@ -6309,18 +6407,18 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 3
        }
       ],
-      "cost": 24200,
+      "cost": 33200,
       "score": 23300,
       "surplus": 300,
       "players": 5,
@@ -6332,25 +6430,25 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 32250,
+      "cost": 37800,
       "score": 23400,
       "surplus": 400,
       "players": 3,
@@ -6365,11 +6463,11 @@
    "score": 250000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/199.png",
-   "expires": "9 Days 17 Hours",
+   "expires": "9 Days 14 Hours",
    "notes": [],
-   "order": 29,
+   "order": 25,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-13T18:39+00:00",
+   "expires_at": "2026-12-13T18:09+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -6684,39 +6782,46 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 299
+        "qty": 301
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 211300,
-      "score": 250270,
-      "surplus": 270,
-      "players": 300
+      "cost": 211350,
+      "score": 250110,
+      "surplus": 110,
+      "players": 302
      },
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 44
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 61
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 244000,
-      "score": 250100,
-      "surplus": 100,
-      "players": 61
+      "cost": 359200,
+      "score": 250200,
+      "surplus": 200,
+      "players": 46
      },
      "fast": {
       "lines": [
@@ -6724,61 +6829,75 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 22
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 27
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 395750,
-      "score": 250300,
-      "surplus": 300,
-      "players": 23
+      "cost": 388550,
+      "score": 250200,
+      "surplus": 200,
+      "players": 30
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 299
+        "qty": 301
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 211300,
-      "score": 250270,
-      "surplus": 270,
-      "players": 300,
+      "cost": 211350,
+      "score": 250110,
+      "surplus": 110,
+      "players": 302,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 44
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 61
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 244000,
-      "score": 250100,
-      "surplus": 100,
-      "players": 61,
+      "cost": 359200,
+      "score": 250200,
+      "surplus": 200,
+      "players": 46,
       "estimate": true
      },
      "fast": {
@@ -6787,21 +6906,28 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 22
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 27
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 395750,
-      "score": 250300,
-      "surplus": 300,
-      "players": 23,
+      "cost": 388550,
+      "score": 250200,
+      "surplus": 200,
+      "players": 30,
       "estimate": true
      }
     }
@@ -6813,11 +6939,11 @@
    "score": 500000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/200.png",
-   "expires": "9 Days 19 Hours",
+   "expires": "9 Days 14 Hours",
    "notes": [],
-   "order": 53,
+   "order": 49,
    "first_seen": "2026-11-24T06:00+00:00",
-   "expires_at": "2026-12-13T20:39+00:00",
+   "expires_at": "2026-12-13T18:09+00:00",
    "reward": {
     "kind": "pick",
     "player": null
@@ -6827,39 +6953,32 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 600
+        "qty": 603
        }
       ],
-      "cost": 422000,
-      "score": 500100,
-      "surplus": 100,
-      "players": 601
+      "cost": 422100,
+      "score": 500490,
+      "surplus": 490,
+      "players": 603
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 122
+        "score": 5500,
+        "price": 7900,
+        "qty": 91
        }
       ],
-      "cost": 488000,
-      "score": 500200,
-      "surplus": 200,
-      "players": 122
+      "cost": 718900,
+      "score": 500500,
+      "surplus": 500,
+      "players": 91
      },
      "fast": {
       "lines": [
@@ -6867,61 +6986,54 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 44
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 2
+        "price": 12750,
+        "qty": 59
        }
       ],
-      "cost": 791500,
-      "score": 500600,
-      "surplus": 600,
-      "players": 46
+      "cost": 771500,
+      "score": 500700,
+      "surplus": 700,
+      "players": 60
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 600
+        "qty": 603
        }
       ],
-      "cost": 422000,
-      "score": 500100,
-      "surplus": 100,
-      "players": 601,
+      "cost": 422100,
+      "score": 500490,
+      "surplus": 490,
+      "players": 603,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 122
+        "score": 5500,
+        "price": 7900,
+        "qty": 91
        }
       ],
-      "cost": 488000,
-      "score": 500200,
-      "surplus": 200,
-      "players": 122,
+      "cost": 718900,
+      "score": 500500,
+      "surplus": 500,
+      "players": 91,
       "estimate": true
      },
      "fast": {
@@ -6930,21 +7042,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 44
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 2
+        "price": 12750,
+        "qty": 59
        }
       ],
-      "cost": 791500,
-      "score": 500600,
-      "surplus": 600,
-      "players": 46,
+      "cost": 771500,
+      "score": 500700,
+      "surplus": 700,
+      "players": 60,
       "estimate": true
      }
     }
@@ -6956,11 +7068,11 @@
    "score": 60000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/204.png",
-   "expires": "20 Days 58 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 4,
+   "order": 1,
    "first_seen": "2026-11-29T18:44+00:00",
-   "expires_at": "2026-12-26T11:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -6970,24 +7082,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 70
+        "qty": 72
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 51000,
-      "score": 60200,
-      "surplus": 200,
-      "players": 71
+      "cost": 51050,
+      "score": 60040,
+      "surplus": 40,
+      "players": 73
      },
      "optimal": {
       "lines": [
@@ -6995,21 +7107,14 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 12
+        "price": 7900,
+        "qty": 11
        }
       ],
-      "cost": 60200,
-      "score": 60200,
-      "surplus": 200,
-      "players": 14
+      "cost": 86900,
+      "score": 60500,
+      "surplus": 500,
+      "players": 11
      },
      "fast": {
       "lines": [
@@ -7017,45 +7122,45 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 4
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 2
+        "price": 12750,
+        "qty": 6
        }
       ],
-      "cost": 91500,
-      "score": 60600,
-      "surplus": 600,
-      "players": 6
+      "cost": 95750,
+      "score": 60800,
+      "surplus": 800,
+      "players": 7
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 70
+        "qty": 72
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 51000,
-      "score": 60200,
-      "surplus": 200,
-      "players": 71,
+      "cost": 51050,
+      "score": 60040,
+      "surplus": 40,
+      "players": 73,
       "estimate": true
      },
      "optimal": {
@@ -7064,21 +7169,14 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 12
+        "price": 7900,
+        "qty": 11
        }
       ],
-      "cost": 60200,
-      "score": 60200,
-      "surplus": 200,
-      "players": 14,
+      "cost": 86900,
+      "score": 60500,
+      "surplus": 500,
+      "players": 11,
       "estimate": true
      },
      "fast": {
@@ -7087,21 +7185,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 4
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 2
+        "price": 12750,
+        "qty": 6
        }
       ],
-      "cost": 91500,
-      "score": 60600,
-      "surplus": 600,
-      "players": 6,
+      "cost": 95750,
+      "score": 60800,
+      "surplus": 800,
+      "players": 7,
       "estimate": true
      }
     }
@@ -7113,11 +7211,11 @@
    "score": 15000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/205.png",
-   "expires": "17 Days 18 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 11,
+   "order": 8,
    "first_seen": "2026-11-27T18:51+00:00",
-   "expires_at": "2026-12-21T19:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -7134,17 +7232,17 @@
         "qty": 18
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 3
        }
       ],
-      "cost": 13000,
-      "score": 15010,
-      "surplus": 10,
-      "players": 20
+      "cost": 13200,
+      "score": 15000,
+      "surplus": 0,
+      "players": 21
      },
      "optimal": {
       "lines": [
@@ -7152,18 +7250,18 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 16200,
+      "cost": 21600,
       "score": 15100,
       "surplus": 100,
       "players": 3
@@ -7174,18 +7272,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 21500,
+      "cost": 25050,
       "score": 15100,
       "surplus": 100,
       "players": 2
@@ -7202,17 +7300,17 @@
         "qty": 18
        },
        {
-        "rating": 73,
+        "rating": 62,
         "rarity": "Common",
-        "score": 35,
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 3
        }
       ],
-      "cost": 13000,
-      "score": 15010,
-      "surplus": 10,
-      "players": 20,
+      "cost": 13200,
+      "score": 15000,
+      "surplus": 0,
+      "players": 21,
       "estimate": true
      },
      "optimal": {
@@ -7221,18 +7319,18 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
+        "price": 7900,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 16200,
+      "cost": 21600,
       "score": 15100,
       "surplus": 100,
       "players": 3,
@@ -7244,18 +7342,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 21500,
+      "cost": 25050,
       "score": 15100,
       "surplus": 100,
       "players": 2,
@@ -7270,11 +7368,11 @@
    "score": 220000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/214.png",
-   "expires": "18 Days 20 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 12,
+   "order": 9,
    "first_seen": "2026-11-26T18:51+00:00",
-   "expires_at": "2026-12-22T21:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -7291,16 +7389,23 @@
         "qty": 265
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
+        "price": 350,
+        "qty": 1
+       },
+       {
+        "rating": 62,
+        "rarity": "Common",
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 1
        }
       ],
-      "cost": 185900,
-      "score": 220020,
-      "surplus": 20,
+      "cost": 186050,
+      "score": 220005,
+      "surplus": 5,
       "players": 267
      },
      "optimal": {
@@ -7309,21 +7414,14 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 51
+        "price": 7900,
+        "qty": 40
        }
       ],
-      "cost": 216200,
-      "score": 220100,
-      "surplus": 100,
-      "players": 53
+      "cost": 316000,
+      "score": 220000,
+      "surplus": 0,
+      "players": 40
      },
      "fast": {
       "lines": [
@@ -7331,14 +7429,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 20
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 24
        }
       ],
-      "cost": 350000,
-      "score": 220000,
-      "surplus": 0,
-      "players": 20
+      "cost": 344500,
+      "score": 221200,
+      "surplus": 1200,
+      "players": 26
      }
     },
     "pc": {
@@ -7352,16 +7457,23 @@
         "qty": 265
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
+        "price": 350,
+        "qty": 1
+       },
+       {
+        "rating": 62,
+        "rarity": "Common",
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 1
        }
       ],
-      "cost": 185900,
-      "score": 220020,
-      "surplus": 20,
+      "cost": 186050,
+      "score": 220005,
+      "surplus": 5,
       "players": 267,
       "estimate": true
      },
@@ -7371,21 +7483,14 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 51
+        "price": 7900,
+        "qty": 40
        }
       ],
-      "cost": 216200,
-      "score": 220100,
-      "surplus": 100,
-      "players": 53,
+      "cost": 316000,
+      "score": 220000,
+      "surplus": 0,
+      "players": 40,
       "estimate": true
      },
      "fast": {
@@ -7394,14 +7499,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 20
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 24
        }
       ],
-      "cost": 350000,
-      "score": 220000,
-      "surplus": 0,
-      "players": 20,
+      "cost": 344500,
+      "score": 221200,
+      "surplus": 1200,
+      "players": 26,
       "estimate": true
      }
     }
@@ -7413,11 +7525,11 @@
    "score": 240000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/215.png",
-   "expires": "17 Days 23 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 7,
+   "order": 4,
    "first_seen": "2026-11-28T18:41+00:00",
-   "expires_at": "2026-12-22T00:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -7427,24 +7539,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 287
+        "qty": 289
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 202900,
-      "score": 240310,
-      "surplus": 310,
-      "players": 288
+      "cost": 202950,
+      "score": 240150,
+      "surplus": 150,
+      "players": 290
      },
      "optimal": {
       "lines": [
@@ -7452,15 +7564,15 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 42
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 57
+        "price": 5800,
+        "qty": 2
        },
        {
         "rating": 84,
@@ -7470,56 +7582,49 @@
         "qty": 1
        }
       ],
-      "cost": 234800,
+      "cost": 344100,
       "score": 240030,
       "surplus": 30,
-      "players": 59
+      "players": 45
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
+        "rating": 88,
         "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 3
-       },
-       {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 18
+        "score": 8300,
+        "price": 12750,
+        "qty": 29
        }
       ],
-      "cost": 393000,
-      "score": 240000,
-      "surplus": 0,
-      "players": 21
+      "cost": 369750,
+      "score": 240700,
+      "surplus": 700,
+      "players": 29
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 287
+        "qty": 289
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 202900,
-      "score": 240310,
-      "surplus": 310,
-      "players": 288,
+      "cost": 202950,
+      "score": 240150,
+      "surplus": 150,
+      "players": 290,
       "estimate": true
      },
      "optimal": {
@@ -7528,15 +7633,15 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 42
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 57
+        "price": 5800,
+        "qty": 2
        },
        {
         "rating": 84,
@@ -7546,33 +7651,26 @@
         "qty": 1
        }
       ],
-      "cost": 234800,
+      "cost": 344100,
       "score": 240030,
       "surplus": 30,
-      "players": 59,
+      "players": 45,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
+        "rating": 88,
         "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 3
-       },
-       {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 18
+        "score": 8300,
+        "price": 12750,
+        "qty": 29
        }
       ],
-      "cost": 393000,
-      "score": 240000,
-      "surplus": 0,
-      "players": 21,
+      "cost": 369750,
+      "score": 240700,
+      "surplus": 700,
+      "players": 29,
       "estimate": true
      }
     }
@@ -7584,11 +7682,11 @@
    "score": 220000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/217.png",
-   "expires": "19 Days 11 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 6,
+   "order": 3,
    "first_seen": "2026-11-28T18:41+00:00",
-   "expires_at": "2026-12-23T12:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -7605,16 +7703,23 @@
         "qty": 265
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
+        "price": 350,
+        "qty": 1
+       },
+       {
+        "rating": 62,
+        "rarity": "Common",
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 1
        }
       ],
-      "cost": 185900,
-      "score": 220020,
-      "surplus": 20,
+      "cost": 186050,
+      "score": 220005,
+      "surplus": 5,
       "players": 267
      },
      "optimal": {
@@ -7623,21 +7728,14 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 51
+        "price": 7900,
+        "qty": 40
        }
       ],
-      "cost": 216200,
-      "score": 220100,
-      "surplus": 100,
-      "players": 53
+      "cost": 316000,
+      "score": 220000,
+      "surplus": 0,
+      "players": 40
      },
      "fast": {
       "lines": [
@@ -7645,14 +7743,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 20
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 24
        }
       ],
-      "cost": 350000,
-      "score": 220000,
-      "surplus": 0,
-      "players": 20
+      "cost": 344500,
+      "score": 221200,
+      "surplus": 1200,
+      "players": 26
      }
     },
     "pc": {
@@ -7666,16 +7771,23 @@
         "qty": 265
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
+        "price": 350,
+        "qty": 1
+       },
+       {
+        "rating": 62,
+        "rarity": "Common",
+        "score": 20,
         "price": 200,
-        "qty": 2
+        "qty": 1
        }
       ],
-      "cost": 185900,
-      "score": 220020,
-      "surplus": 20,
+      "cost": 186050,
+      "score": 220005,
+      "surplus": 5,
       "players": 267,
       "estimate": true
      },
@@ -7685,21 +7797,14 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 51
+        "price": 7900,
+        "qty": 40
        }
       ],
-      "cost": 216200,
-      "score": 220100,
-      "surplus": 100,
-      "players": 53,
+      "cost": 316000,
+      "score": 220000,
+      "surplus": 0,
+      "players": 40,
       "estimate": true
      },
      "fast": {
@@ -7708,14 +7813,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 20
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 24
        }
       ],
-      "cost": 350000,
-      "score": 220000,
-      "surplus": 0,
-      "players": 20,
+      "cost": 344500,
+      "score": 221200,
+      "surplus": 1200,
+      "players": 26,
       "estimate": true
      }
     }
@@ -7727,11 +7839,11 @@
    "score": 50000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/219.png",
-   "expires": "16 Days 59 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 10,
+   "order": 7,
    "first_seen": "2026-11-29T20:44+00:00",
-   "expires_at": "2026-12-22T12:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pick",
     "player": null
@@ -7741,33 +7853,33 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 58
+        "qty": 60
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 42600,
-      "score": 50240,
-      "surplus": 240,
-      "players": 59
+      "cost": 42650,
+      "score": 50080,
+      "surplus": 80,
+      "players": 61
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 12
+        "score": 5500,
+        "price": 7900,
+        "qty": 9
        },
        {
         "rating": 84,
@@ -7777,73 +7889,73 @@
         "qty": 1
        }
       ],
-      "cost": 48700,
-      "score": 50030,
-      "surplus": 30,
-      "players": 13
+      "cost": 71800,
+      "score": 50330,
+      "surplus": 330,
+      "players": 10
      },
      "fast": {
       "lines": [
        {
+        "rating": 89,
+        "rarity": "Common",
+        "score": 11000,
+        "price": 19250,
+        "qty": 2
+       },
+       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 5
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 12750,
+        "qty": 3
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 63850,
-      "score": 51100,
-      "surplus": 1100,
-      "players": 7
+      "cost": 82550,
+      "score": 51000,
+      "surplus": 1000,
+      "players": 6
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 58
+        "qty": 60
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 42600,
-      "score": 50240,
-      "surplus": 240,
-      "players": 59,
+      "cost": 42650,
+      "score": 50080,
+      "surplus": 80,
+      "players": 61,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 12
+        "score": 5500,
+        "price": 7900,
+        "qty": 9
        },
        {
         "rating": 84,
@@ -7853,40 +7965,40 @@
         "qty": 1
        }
       ],
-      "cost": 48700,
-      "score": 50030,
-      "surplus": 30,
-      "players": 13,
+      "cost": 71800,
+      "score": 50330,
+      "surplus": 330,
+      "players": 10,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
+        "rating": 89,
+        "rarity": "Common",
+        "score": 11000,
+        "price": 19250,
+        "qty": 2
+       },
+       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 5
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 12750,
+        "qty": 3
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 63850,
-      "score": 51100,
-      "surplus": 1100,
-      "players": 7,
+      "cost": 82550,
+      "score": 51000,
+      "surplus": 1000,
+      "players": 6,
       "estimate": true
      }
     }
@@ -7898,11 +8010,11 @@
    "score": 300000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/221.png",
-   "expires": "14 Days 19 Hours",
+   "expires": "14 Days 14 Hours",
    "notes": [],
-   "order": 52,
+   "order": 48,
    "first_seen": "2026-11-27T18:51+00:00",
-   "expires_at": "2026-12-18T20:39+00:00",
+   "expires_at": "2026-12-18T18:09+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -8253,138 +8365,166 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 359
+        "qty": 362
        }
       ],
-      "cost": 253300,
-      "score": 300070,
-      "surplus": 70,
-      "players": 360
+      "cost": 253400,
+      "score": 300460,
+      "surplus": 460,
+      "players": 362
      },
      "optimal": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 52
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 73
+        "price": 5800,
+        "qty": 1
        },
        {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 1
+        "qty": 2
        }
       ],
-      "cost": 292700,
-      "score": 300130,
-      "surplus": 130,
-      "players": 74
+      "cost": 430750,
+      "score": 300060,
+      "surplus": 60,
+      "players": 56
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 1
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 26
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 33
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
+        "qty": 1
        }
       ],
-      "cost": 481000,
+      "cost": 465050,
       "score": 300000,
       "surplus": 0,
-      "players": 27
+      "players": 36
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 359
+        "qty": 362
        }
       ],
-      "cost": 253300,
-      "score": 300070,
-      "surplus": 70,
-      "players": 360,
+      "cost": 253400,
+      "score": 300460,
+      "surplus": 460,
+      "players": 362,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 52
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 73
+        "price": 5800,
+        "qty": 1
        },
        {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 1
+        "qty": 2
        }
       ],
-      "cost": 292700,
-      "score": 300130,
-      "surplus": 130,
-      "players": 74,
+      "cost": 430750,
+      "score": 300060,
+      "surplus": 60,
+      "players": 56,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 90,
-        "rarity": "Common",
-        "score": 14000,
-        "price": 26000,
-        "qty": 1
-       },
-       {
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 26
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 33
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
+        "qty": 1
        }
       ],
-      "cost": 481000,
+      "cost": 465050,
       "score": 300000,
       "surplus": 0,
-      "players": 27,
+      "players": 36,
       "estimate": true
      }
     }
@@ -8396,11 +8536,11 @@
    "score": 50000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/222.png",
-   "expires": "19 Days 11 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 9,
+   "order": 6,
    "first_seen": "2026-11-27T18:51+00:00",
-   "expires_at": "2026-12-23T12:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -8750,586 +8890,33 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 58
-       }
-      ],
-      "cost": 42600,
-      "score": 50240,
-      "surplus": 240,
-      "players": 59
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 12
+        "qty": 60
        },
        {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 1
-       }
-      ],
-      "cost": 48700,
-      "score": 50030,
-      "surplus": 30,
-      "players": 13
-     },
-     "fast": {
-      "lines": [
-       {
-        "rating": 88,
-        "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
-        "qty": 5
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
-       }
-      ],
-      "cost": 63850,
-      "score": 51100,
-      "surplus": 1100,
-      "players": 7
-     }
-    },
-    "pc": {
-     "cheap": {
-      "lines": [
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 58
-       }
-      ],
-      "cost": 42600,
-      "score": 50240,
-      "surplus": 240,
-      "players": 59,
-      "estimate": true
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 12
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 1
-       }
-      ],
-      "cost": 48700,
-      "score": 50030,
-      "surplus": 30,
-      "players": 13,
-      "estimate": true
-     },
-     "fast": {
-      "lines": [
-       {
-        "rating": 88,
-        "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
-        "qty": 5
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
-       },
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 1
-       }
-      ],
-      "cost": 63850,
-      "score": 51100,
-      "surplus": 1100,
-      "players": 7,
-      "estimate": true
-     }
-    }
-   }
-  },
-  {
-   "id": 223,
-   "name": "Noa Lang",
-   "score": 13000,
-   "min_rating": 45,
-   "image": "https://futmind.com/image-generator/sbc/223.png",
-   "expires": "6 Days 16 Hours",
-   "notes": [],
-   "order": 1,
-   "first_seen": "2026-12-03T18:58+00:00",
-   "expires_at": "2026-12-10T17:39+00:00",
-   "reward": {
-    "kind": "player",
-    "player": {
-     "v": 5,
-     "id": 50571028,
-     "slug": "noa-lang",
-     "card_image": "https://card-image.futmind.com/en/27/50571028.png",
-     "name": "Noa Lang",
-     "rating": 86,
-     "position": "LM",
-     "pac": 88,
-     "sho": 86,
-     "pas": 85,
-     "dri": 89,
-     "def": 57,
-     "phy": 78,
-     "weak_foot": "3",
-     "skill_moves": "5",
-     "foot": "Right",
-     "height": "179",
-     "rarity": "Thunderstruck",
-     "detail": {
-      "Acceleration": 92,
-      "Sprint Speed": 85,
-      "Agility": 91,
-      "Balance": 88,
-      "Reactions": 86,
-      "Ball Control": 90,
-      "Dribbling": 88,
-      "Composure": 87,
-      "Attacking Position": 84,
-      "Finishing": 88,
-      "Shot Power": 85,
-      "Long Shots": 85,
-      "Volleys": 87,
-      "Penalties": 81,
-      "Interceptions": 65,
-      "Heading Accuracy": 56,
-      "Defensive Awareness": 54,
-      "Standing Tackle": 58,
-      "Sliding Tackle": 49,
-      "Vision": 88,
-      "Crossing": 83,
-      "FK Accuracy": 66,
-      "Short Pass": 88,
-      "Long Pass": 80,
-      "Curve": 86,
-      "Jumping": 78,
-      "Stamina": 87,
-      "Strength": 72,
-      "Aggression": 83
-     },
-     "positions": {
-      "CB": 72,
-      "LB": 72,
-      "RB": 74,
-      "CDM": 84,
-      "CM": 87,
-      "CAM": 87,
-      "LM": 87,
-      "RM": 87,
-      "LW": 86,
-      "RW": 83,
-      "ST": 83
-     },
-     "playstyles": [
-      {
-       "slug": "gamechanger",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M0,0M-0.00041399,256 C-0.00041399,256,255.99958601,0,255.99958601,0 C255.99958601,0,511.99958601,256,511.99958601,256 C511.99958601,256,255.99958601,512,255.99958601,512 C255.99958601,512,-0.00041399,256,-0.00041399,256Z M318.59958601,152.9 C318.59958601,152.9,318.49958601,152.9,318.49958601,152.9 C313.79958601,160.1,307.59958601,166.3,300.29958601,170.9 C306.99958601,174.8,312.59958601,180.3,316.49958601,186.9 C320.49958601,179.6,326.89958601,173.9,334.69958601,170.9 C329.89958601,168.7,325.69958601,165.2,322.59958601,160.9 C320.89958601,158.5,319.49958601,155.8,318.59958601,152.9Z M170.99958601,357.4 C170.99958601,357.4,170.99958601,357.5,170.99958601,357.5 C177.49958601,345.6,187.29958601,335.8,199.29958601,329.4 C186.99958601,324.5,176.89958601,315.2,170.99958601,303.3 C168.39958601,308.5,164.99958601,313.2,160.89958601,317.3 C155.69958601,322.5,149.49958601,326.6,142.69958601,329.3 C155.69958601,334.2,165.99958601,344.4,170.99958601,357.4Z M114.29958601,205 C114.29958601,205,114.39958601,205,114.39958601,205 C116.79958601,250.9,155.49958601,287.2,201.29958601,287.2 C247.79958601,287.2,286.79958601,249.7,288.19958601,203 C286.39958601,156.7,248.39958601,119.8,203.29958601,118.8 C155.99958601,117.7,115.09958601,156.4,114.29958601,205Z M251.79958601,311.3 C251.79958601,311.3,251.79958601,311.5,251.79958601,311.5 C274.99958601,274,316.49958601,251.3,360.99958601,251.3 C360.99958601,251.3,360.99958601,295.4,360.99958601,295.4 C383.89958601,273.3,406.79958601,251.3,429.69958601,229.2 C406.79958601,207.1,383.89958601,185.1,360.99958601,163 C360.99958601,163,360.99958601,207.1,360.99958601,207.1 C341.79958601,205.6,323.09958601,208.9,306.39958601,217.1 C300.69958601,219.9,295.29958601,223.2,290.19958601,227.1 C285.99958601,241.4,278.39958601,254.5,267.99958601,265.2 C257.39958601,276.3,244.19958601,284.5,229.59958601,289.3 C218.49958601,315.3,214.79958601,343.7,219.49958601,371.5 C222.89958601,391.5,230.39958601,410.6,241.69958601,427.6 C241.69958601,427.6,243.69958601,427.6,243.69958601,427.6 C227.39958601,389.9,230.09958601,346.4,251.79958601,311.3Z M322.59958601,373.4 C322.59958601,373.4,322.59958601,373.3,322.59958601,373.3 C333.59958601,351.7,351.29958601,334.1,373.09958601,323.2 C351.99958601,312.3,334.49958601,295.6,322.59958601,275.1 C312.29958601,296.1,295.19958601,313,274.09958601,323.2 C285.49958601,328.6,295.79958601,336.1,304.39958601,345.3 C312.09958601,353.6,318.19958601,363.1,322.59958601,373.4Z M271.99958601,207 C271.99958601,207,272.09958601,207,272.09958601,207 C270.59958601,220.7,265.69958601,233.8,257.89958601,245.1 C257.89958601,245.1,257.89958601,239.1,257.89958601,239.1 C257.89958601,239.1,229.59958601,239.1,229.59958601,239.1 C227.09958601,249.5,222.29958601,259.1,215.39958601,267.2 C215.39958601,267.2,219.39958601,271.2,219.39958601,271.2 C219.39958601,271.2,180.99958601,271.2,180.99958601,271.2 C180.99958601,271.2,187.09958601,267.2,187.09958601,267.2 C179.69958601,260.2,174.69958601,251.1,172.89958601,241.1 C172.89958601,241.1,144.59958601,237.1,144.59958601,237.1 C144.59958601,237.1,142.59958601,243.1,142.59958601,243.1 C136.59958601,231.1,132.49958601,218.3,130.49958601,205 C130.49958601,205,134.49958601,207,134.49958601,207 C138.69958601,198.2,144.89958601,190.6,152.69958601,184.9 C150.29958601,176.4,149.59958601,167.5,150.69958601,158.8 C150.69958601,158.8,144.59958601,158.8,144.59958601,158.8 C144.59958601,158.8,176.99958601,134.7,176.99958601,134.7 C176.99958601,134.7,176.99958601,140.7,176.99958601,140.7 C186.39958601,141.3,195.09958601,145.6,201.29958601,152.7 C208.09958601,145.6,217.79958601,141.9,227.59958601,142.7 C227.59958601,142.7,227.59958601,136.7,227.59958601,136.7 C238.29958601,145.4,249.09958601,154.1,259.89958601,162.8 C257.19958601,162.1,254.49958601,161.5,251.79958601,160.8 C251.79958601,160.8,249.79958601,186.9,249.79958601,186.9 C257.89958601,193.2,264.19958601,201.5,267.99958601,211 C269.29958601,209.7,270.69958601,208.3,271.99958601,207Z M183.09958601,225.1 C183.09958601,225.1,219.49958601,225.1,219.49958601,225.1 C223.49958601,213.7,227.59958601,202.4,231.59958601,191 C231.59958601,191,201.29958601,168.9,201.29958601,168.9 C201.29958601,168.9,170.99958601,191,170.99958601,191 C174.99958601,202.4,179.09958601,213.7,183.09958601,225.1Z\" fill=\"#24222B\"></path></svg>"
-       }
-      },
-      {
-       "slug": "incisive-pass",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M256 0l256 256l-256 256l-256 -256zM354 144q-11 -34 -43 -53t-70 -14t-63 33q-35 39 -21 91q5 17 20 37q9 13 27 31l52 54l68 -75q17 -20 25 -38q11 -21 10 -40q0 -14 -5 -26v0zM255 215q-16 0 -28 -11.5t-12 -28.5t12 -28.5t28.5 -11.5t28.5 12t11.5 28t-12 28 t-28.5 12zM396 340q4 -3 7 -7v0q6 -10 0 -20l-3 -3q-4 -4 -10 -8q-13 -9 -34 -14q-14 -4 -32 -7l-12 9q15 1 30.5 4.5t24.5 7.5q5 3 8 6q5 6 1 13q-2 3 -5 6q-6 4 -14 7q-17 7 -44 11q-22 4 -49.5 4.5t-57.5 -3.5q-22 -2 -40 -8q-13 -4 -22 -9q-5 -3 -8 -8q-5 -7 1 -13 q4 -4 7 -5q8 -4 15 -6q16 -5 40 -7l-11 -10q-22 4 -37 9q-19 6 -31 14q-7 4 -11 10q-6 10 0 20q3 4 9 9q12 8 33.5 15t51.5 11q26 3 44 2v0h42q19 -2 42.5 -6t41.5 -11q15 -6 23 -13z\" fill=\"#24222B\"></path></svg>"
-       }
-      },
-      {
-       "slug": "technical",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M256 0l256 256l-256 256l-256 -256zM328 279h1l7 1v16l-84 19v47q-11 4 -17.5 14t-6.5 22q0 16 11 27t27 11t27 -11t11 -27q0 -12 -6.5 -22t-17.5 -14v-20l158 -44v-29l-242 -41v-16l84 -19v-63h31l-45 -54l-45 54h31v36l-158 44v29l112 19v0zM253 398q0 5 4 9t9 4t9 -4 t4 -9t-4 -9t-9 -4t-9 3.5t-4 9.5zM380 187l22 -22l-15 -14l-22 21l-21 -21l-15 14l22 22l-22 21l15 14l21 -21l22 21l15 -14zM207 344l-22 -22l22 -21l-15 -14l-21 21l-22 -21l-14 14l21 21l-21 22l14 14l22 -21l21 21z\" fill=\"#24222B\"></path></svg>"
-       }
-      },
-      {
-       "slug": "first-touch",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M256 0l256 256l-256 256l-256 -256zM195 161h-61v36h61v-36zM316 161v36h61v-36h-61zM316 282q0 26 -17.5 43.5t-43 17.5t-43 -17.5t-17.5 -43.5v-65h-61v65q0 34 16.5 61.5t44 44t61 16.5t61 -16.5t44 -44t16.5 -61.5v-65h-61v65zM284 205l19 -30h-51l10 -51l-54 84h51 l-11 53z\" fill=\"#24222B\"></path></svg>"
-       }
-      },
-      {
-       "slug": "quick-step",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M256 0l256 256l-256 256l-256 -256zM196 200l-70 80v59h20v43l20 -116v73h30v-139zM386 339v-59l-70 -80v139h30v-73l20 116v-43h20zM256 56h-1q-24 29 -36.5 64t-12.5 72v127l40 40h5v-97h10v97h5l40 -40v-126q0 -38 -13 -73t-37 -64zM281 146q-8 -14 -24.5 -14 t-25.5 12q0 -16 7.5 -27t17.5 -11t17.5 11.5t7.5 27.5v1zM256 442l36 -39v0q12 -12 14 -28.5t-6 -31.5q-3 14 -13 25l-31 33l-31 -33q-10 -11 -13 -25q-8 14 -6 31t14 29z\" fill=\"#24222B\"></path></svg>"
-       }
-      }
-     ],
-     "league": "Serie A Enilive",
-     "nation": "Netherlands",
-     "club": "SSC Napoli",
-     "club_id": 48,
-     "league_id": 31,
-     "nation_id": 34,
-     "club_logo": "https://futmind.com/images/fifa2027/clubs/48.png",
-     "league_logo": "https://futmind.com/images/fifa2027/leagues/31.png",
-     "nation_logo": "https://futmind.com/images/fifa2027/nations/34.png",
-     "top": {
-      "nation": [
-       {
-        "id": 190045,
-        "name": "Johan Cruyff",
-        "rating": 93,
-        "position": "CAM",
-        "card_image": "https://card-image.futmind.com/en/27/190045.png"
-       },
-       {
-        "id": 214100,
-        "name": "Ruud Gullit",
-        "rating": 91,
-        "position": "CAM",
-        "card_image": "https://card-image.futmind.com/en/27/214100.png"
-       },
-       {
-        "id": 192181,
-        "name": "Marco van Basten",
-        "rating": 91,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/192181.png"
-       },
-       {
-        "id": 238388,
-        "name": "Dennis Bergkamp",
-        "rating": 90,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/238388.png"
-       },
-       {
-        "id": 50560350,
-        "name": "Frenkie de Jong",
-        "rating": 90,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/50560350.png"
-       },
-       {
-        "id": 50535024,
-        "name": "Virgil van Dijk",
-        "rating": 90,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/50535024.png"
-       },
-       {
-        "id": 167680,
-        "name": "Ronald Koeman",
-        "rating": 89,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/167680.png"
-       },
-       {
-        "id": 83891820,
-        "name": "Jaap Stam",
-        "rating": 88,
-        "position": "CDM",
-        "card_image": "https://card-image.futmind.com/en/27/83891820.png"
-       },
-       {
-        "id": 50577752,
-        "name": "Ryan Gravenberch",
-        "rating": 88,
-        "position": "CDM",
-        "card_image": "https://card-image.futmind.com/en/27/50577752.png"
-       },
-       {
-        "id": 51539,
-        "name": "Edwin van der Sar",
-        "rating": 88,
-        "position": "GK",
-        "card_image": "https://card-image.futmind.com/en/27/51539.png"
-       }
-      ],
-      "league": [
-       {
-        "id": 50609602,
-        "name": "Kenan Yıldız",
-        "rating": 90,
-        "position": "CAM",
-        "card_image": "https://card-image.futmind.com/en/27/50609602.png"
-       },
-       {
-        "id": 233700,
-        "name": "Gianluca Vialli",
-        "rating": 89,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/233700.png"
-       },
-       {
-        "id": 50500699,
-        "name": "Fredy Guarín",
-        "rating": 88,
-        "position": "CAM",
-        "card_image": "https://card-image.futmind.com/en/27/50500699.png"
-       },
-       {
-        "id": 50511823,
-        "name": "Alexandre Pato",
-        "rating": 88,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50511823.png"
-       },
-       {
-        "id": 50520076,
-        "name": "Seydou Doumbia",
-        "rating": 88,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50520076.png"
-       },
-       {
-        "id": 50568886,
-        "name": "Scott McTominay",
-        "rating": 88,
-        "position": "CDM",
-        "card_image": "https://card-image.futmind.com/en/27/50568886.png"
-       },
-       {
-        "id": 84165253,
-        "name": "Franco Mastantuono",
-        "rating": 88,
-        "position": "RM",
-        "card_image": "https://card-image.futmind.com/en/27/84165253.png"
-       },
-       {
-        "id": 50518275,
-        "name": "Mario Balotelli",
-        "rating": 88,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50518275.png"
-       },
-       {
-        "id": 67346247,
-        "name": "Alessandro Bastoni",
-        "rating": 88,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/67346247.png"
-       },
-       {
-        "id": 120274,
-        "name": "Antonio Di Natale",
-        "rating": 88,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/120274.png"
-       }
-      ],
-      "club": [
-       {
-        "id": 50568886,
-        "name": "Scott McTominay",
-        "rating": 88,
-        "position": "CDM",
-        "card_image": "https://card-image.futmind.com/en/27/50568886.png"
-       },
-       {
-        "id": 50558884,
-        "name": "André-Franck Zambo Anguissa",
-        "rating": 86,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/50558884.png"
-       },
-       {
-        "id": 50524633,
-        "name": "Kevin De Bruyne",
-        "rating": 86,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/50524633.png"
-       },
-       {
-        "id": 50571028,
-        "name": "Noa Lang",
-        "rating": 86,
-        "position": "LM",
-        "card_image": "https://card-image.futmind.com/en/27/50571028.png"
-       },
-       {
-        "id": 244263,
-        "name": "Amir Rrahmani",
-        "rating": 83,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/244263.png"
-       },
-       {
-        "id": 217870,
-        "name": "Giovanni Di Lorenzo",
-        "rating": 82,
-        "position": "RB",
-        "card_image": "https://card-image.futmind.com/en/27/217870.png"
-       },
-       {
-        "id": 225116,
-        "name": "Alex Meret",
         "rating": 81,
-        "position": "GK",
-        "card_image": "https://card-image.futmind.com/en/27/225116.png"
-       },
-       {
-        "id": 243241,
-        "name": "Alessandro Buongiorno",
-        "rating": 81,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/243241.png"
-       },
-       {
-        "id": 236632,
-        "name": "David Neres",
-        "rating": 81,
-        "position": "LW",
-        "card_image": "https://card-image.futmind.com/en/27/236632.png"
-       },
-       {
-        "id": 224836,
-        "name": "Vanja Milinković-Savić",
-        "rating": 80,
-        "position": "GK",
-        "card_image": "https://card-image.futmind.com/en/27/224836.png"
-       }
-      ]
-     }
-    }
-   },
-   "builds": {
-    "console": {
-     "cheap": {
-      "lines": [
-       {
-        "rating": 84,
         "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 16
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 11200,
-      "score": 13280,
-      "surplus": 280,
-      "players": 16
+      "cost": 42650,
+      "score": 50080,
+      "surplus": 80,
+      "players": 61
      },
      "optimal": {
       "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 3
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 1
-       }
-      ],
-      "cost": 12700,
-      "score": 13130,
-      "surplus": 130,
-      "players": 4
-     },
-     "fast": {
-      "lines": [
-       {
-        "rating": 88,
-        "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
-        "qty": 1
-       },
        {
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
-       }
-      ],
-      "cost": 16850,
-      "score": 13800,
-      "surplus": 800,
-      "players": 2
-     }
-    },
-    "pc": {
-     "cheap": {
-      "lines": [
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 16
-       }
-      ],
-      "cost": 11200,
-      "score": 13280,
-      "surplus": 280,
-      "players": 16,
-      "estimate": true
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 3
+        "price": 7900,
+        "qty": 9
        },
        {
         "rating": 84,
@@ -9339,411 +8926,10 @@
         "qty": 1
        }
       ],
-      "cost": 12700,
-      "score": 13130,
-      "surplus": 130,
-      "players": 4,
-      "estimate": true
-     },
-     "fast": {
-      "lines": [
-       {
-        "rating": 88,
-        "rarity": "Common",
-        "score": 8300,
-        "price": 10750,
-        "qty": 1
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
-       }
-      ],
-      "cost": 16850,
-      "score": 13800,
-      "surplus": 800,
-      "players": 2,
-      "estimate": true
-     }
-    }
-   }
-  },
-  {
-   "id": 224,
-   "name": "Seko Fofana",
-   "score": 17000,
-   "min_rating": 45,
-   "image": "https://futmind.com/image-generator/sbc/224.png",
-   "expires": "5 Days 16 Hours",
-   "notes": [],
-   "order": 19,
-   "first_seen": "2026-12-02T19:50+00:00",
-   "expires_at": "2026-12-09T17:39+00:00",
-   "reward": {
-    "kind": "player",
-    "player": {
-     "v": 5,
-     "id": 67325184,
-     "slug": "seko-fofana",
-     "card_image": "https://card-image.futmind.com/en/27/67325184.png",
-     "name": "Seko Fofana",
-     "rating": 86,
-     "position": "CM",
-     "pac": 80,
-     "sho": 85,
-     "pas": 83,
-     "dri": 86,
-     "def": 81,
-     "phy": 88,
-     "weak_foot": "4",
-     "skill_moves": "3",
-     "foot": "Right",
-     "height": "185",
-     "rarity": "FC Heritage",
-     "detail": {
-      "Acceleration": 77,
-      "Sprint Speed": 82,
-      "Agility": 83,
-      "Balance": 75,
-      "Reactions": 82,
-      "Ball Control": 88,
-      "Dribbling": 86,
-      "Composure": 85,
-      "Attacking Position": 86,
-      "Finishing": 82,
-      "Shot Power": 93,
-      "Long Shots": 89,
-      "Volleys": 76,
-      "Penalties": 65,
-      "Interceptions": 83,
-      "Heading Accuracy": 70,
-      "Defensive Awareness": 80,
-      "Standing Tackle": 86,
-      "Sliding Tackle": 79,
-      "Vision": 86,
-      "Crossing": 70,
-      "FK Accuracy": 70,
-      "Short Pass": 91,
-      "Long Pass": 84,
-      "Curve": 82,
-      "Jumping": 82,
-      "Stamina": 84,
-      "Strength": 91,
-      "Aggression": 85
-     },
-     "positions": {
-      "CB": 81,
-      "LB": 81,
-      "RB": 85,
-      "CDM": 86,
-      "CM": 86,
-      "CAM": 84,
-      "LM": 84,
-      "RM": 84,
-      "LW": 84,
-      "RW": 84,
-      "ST": 84
-     },
-     "playstyles": [
-      {
-       "slug": "power-shot",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M512 256l-256 -256l-256 256l256 256zM364 365q-18 19 -42 28.5t-49 9.5q-35 0 -65 -18q22 8 46.5 8t47.5 -9t41 -26q22 -20 33 -45.5t11 -53t-11 -53t-33 -46.5q-26 -25 -63 -32t-72 6q38 -22 81.5 -17t74.5 36q22 22 33 49.5t11 56.5v0q0 30 -11.5 57.5t-32.5 48.5z M257 355h-5l-134 -12h138q13 0 25 -4l9 -25l-16 -23h-32l-16 22l4 13l-35 5q-19 -17 -27 -41h13q3 7 8 15h27l17 -22l-9 -29l-27 -9l-22 16q0 8 2 14h-117l103 -13v-4q0 -29 17 -53l13 3l9 25l25 9l26 -18v-27l-22 -16q-8 2 -16 7l-125 2l152 -25q9 -2 17 -1q40 0 67.5 28.5 t27.5 68.5v0q0 39 -28.5 66.5t-68.5 27.5zM310 237v0l-20 6v0l-25 -18l1 -28l22 -16q22 9 37 28l-9 26zM342 263q0 10 -4.5 22.5t-10.5 21.5l-27 -1l-16 -22l10 -29l26 -8z\" fill=\"#4E2611\"></path></svg>"
-       }
-      },
-      {
-       "slug": "incisive-pass",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M256 0l256 256l-256 256l-256 -256zM354 144q-11 -34 -43 -53t-70 -14t-63 33q-35 39 -21 91q5 17 20 37q9 13 27 31l52 54l68 -75q17 -20 25 -38q11 -21 10 -40q0 -14 -5 -26v0zM255 215q-16 0 -28 -11.5t-12 -28.5t12 -28.5t28.5 -11.5t28.5 12t11.5 28t-12 28 t-28.5 12zM396 340q4 -3 7 -7v0q6 -10 0 -20l-3 -3q-4 -4 -10 -8q-13 -9 -34 -14q-14 -4 -32 -7l-12 9q15 1 30.5 4.5t24.5 7.5q5 3 8 6q5 6 1 13q-2 3 -5 6q-6 4 -14 7q-17 7 -44 11q-22 4 -49.5 4.5t-57.5 -3.5q-22 -2 -40 -8q-13 -4 -22 -9q-5 -3 -8 -8q-5 -7 1 -13 q4 -4 7 -5q8 -4 15 -6q16 -5 40 -7l-11 -10q-22 4 -37 9q-19 6 -31 14q-7 4 -11 10q-6 10 0 20q3 4 9 9q12 8 33.5 15t51.5 11q26 3 44 2v0h42q19 -2 42.5 -6t41.5 -11q15 -6 23 -13z\" fill=\"#4E2611\"></path></svg>"
-       }
-      },
-      {
-       "slug": "pinged-pass",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M512 256l-256 -256l-256 256l256 256zM273 406v0v0zM273 406l13 -59l-105 15l26 -53l-145 -31h266v28l63 -50l-63 -50v29l-266 -1l145 -30l-26 -53l105 15l-13 -60q86 33 146 117l23 33l-23 33q-60 84 -146 117z\" fill=\"#4E2611\"></path></svg>"
-       }
-      },
-      {
-       "slug": "intercept",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M256 0l256 256l-256 256l-256 -256zM262 319l-20 -21l-29 29q-14 14 -33.5 14t-33.5 -14t-14 -34t14 -34l19 -19l28 27l28 -125l-99 100q-22 22 -22 54t22.5 54.5t54 22.5t54.5 -23zM348 201l-8 8q-2 2 -2 5t2.5 5.5t5.5 2.5t5 -2l49 -49l-11 -11l-27 27q-11 -7 -24.5 -6 t-23.5 11q-13 13 -11 31l-59 60l34 34l59 -60l4 1q16 0 27 -12q8 -8 10.5 -18.5t-1.5 -21.5l-17 11q1 9 -5 15t-14 6t-13.5 -5.5t-5.5 -13.5t5.5 -13.5t13.5 -5.5q4 0 7 1z\" fill=\"#4E2611\"></path></svg>"
-       }
-      },
-      {
-       "slug": "relentless",
-       "plus": false,
-       "icon": {
-        "svg": "<svg class=\"block\" height=\"100%\" preserveaspectratio=\"xMidYMid meet\" viewbox=\"-15 -10 550 550\" width=\"100%\"><path d=\"M512 256l-256 -256l-256 256l256 256zM381 157v45h33v106h-33v45h-94l14 -22h57v-42h32v-68h-32v-42h-76l5 -22h94zM138 331h83l-5 22h-102v-196h97l-14 22h-59v152zM305 273l-25 40l-41 63l20 -98h-94l100 -156l-19 94h95z\" fill=\"#4E2611\"></path></svg>"
-       }
-      }
-     ],
-     "league": "Liga Portugal",
-     "nation": "Ivory Coast",
-     "club": "FC Porto",
-     "club_id": 236,
-     "league_id": 308,
-     "nation_id": 108,
-     "club_logo": "https://futmind.com/images/fifa2027/clubs/236.png",
-     "league_logo": "https://futmind.com/images/fifa2027/leagues/308.png",
-     "nation_logo": "https://futmind.com/images/fifa2027/nations/108.png",
-     "top": {
-      "nation": [
-       {
-        "id": 31432,
-        "name": "Didier Drogba",
-        "rating": 89,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/31432.png"
-       },
-       {
-        "id": 67129153,
-        "name": "Yaya Touré",
-        "rating": 89,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/67129153.png"
-       },
-       {
-        "id": 50520076,
-        "name": "Seydou Doumbia",
-        "rating": 88,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50520076.png"
-       },
-       {
-        "id": 50502381,
-        "name": "Gervinho",
-        "rating": 87,
-        "position": "LW",
-        "card_image": "https://card-image.futmind.com/en/27/50502381.png"
-       },
-       {
-        "id": 50591213,
-        "name": "Yoan Bonny",
-        "rating": 87,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50591213.png"
-       },
-       {
-        "id": 50409660,
-        "name": "Yan Diomande",
-        "rating": 86,
-        "position": "RW",
-        "card_image": "https://card-image.futmind.com/en/27/50409660.png"
-       },
-       {
-        "id": 67325184,
-        "name": "Seko Fofana",
-        "rating": 86,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/67325184.png"
-       },
-       {
-        "id": 50414884,
-        "name": "Jocelin Ta Bi",
-        "rating": 85,
-        "position": "RM",
-        "card_image": "https://card-image.futmind.com/en/27/50414884.png"
-       },
-       {
-        "id": 50557758,
-        "name": "Nicolas Pépé",
-        "rating": 84,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50557758.png"
-       },
-       {
-        "id": 50602179,
-        "name": "Ousmane Diomande",
-        "rating": 83,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/50602179.png"
-       }
-      ],
-      "league": [
-       {
-        "id": 50521010,
-        "name": "Hulk",
-        "rating": 90,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50521010.png"
-       },
-       {
-        "id": 3622,
-        "name": "Ricardo Carvalho",
-        "rating": 88,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/3622.png"
-       },
-       {
-        "id": 83906855,
-        "name": "Quaresma",
-        "rating": 87,
-        "position": "LW",
-        "card_image": "https://card-image.futmind.com/en/27/83906855.png"
-       },
-       {
-        "id": 50578820,
-        "name": "Jhon Durán",
-        "rating": 87,
-        "position": "ST",
-        "card_image": "https://card-image.futmind.com/en/27/50578820.png"
-       },
-       {
-        "id": 50586465,
-        "name": "Maximiliano Araújo",
-        "rating": 87,
-        "position": "LM",
-        "card_image": "https://card-image.futmind.com/en/27/50586465.png"
-       },
-       {
-        "id": 50602780,
-        "name": "Gabriel Silva",
-        "rating": 86,
-        "position": "LW",
-        "card_image": "https://card-image.futmind.com/en/27/50602780.png"
-       },
-       {
-        "id": 50597341,
-        "name": "Jakub Kiwior",
-        "rating": 86,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/50597341.png"
-       },
-       {
-        "id": 234577,
-        "name": "Diogo Costa",
-        "rating": 86,
-        "position": "GK",
-        "card_image": "https://card-image.futmind.com/en/27/234577.png"
-       },
-       {
-        "id": 50597893,
-        "name": "Nestory Irankunda",
-        "rating": 86,
-        "position": "RM",
-        "card_image": "https://card-image.futmind.com/en/27/50597893.png"
-       },
-       {
-        "id": 67325184,
-        "name": "Seko Fofana",
-        "rating": 86,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/67325184.png"
-       }
-      ],
-      "club": [
-       {
-        "id": 50597341,
-        "name": "Jakub Kiwior",
-        "rating": 86,
-        "position": "CB",
-        "card_image": "https://card-image.futmind.com/en/27/50597341.png"
-       },
-       {
-        "id": 234577,
-        "name": "Diogo Costa",
-        "rating": 86,
-        "position": "GK",
-        "card_image": "https://card-image.futmind.com/en/27/234577.png"
-       },
-       {
-        "id": 67325184,
-        "name": "Seko Fofana",
-        "rating": 86,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/67325184.png"
-       },
-       {
-        "id": 50590377,
-        "name": "Gabri Veiga",
-        "rating": 85,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/50590377.png"
-       },
-       {
-        "id": 50408681,
-        "name": "William Gomes",
-        "rating": 84,
-        "position": "RW",
-        "card_image": "https://card-image.futmind.com/en/27/50408681.png"
-       },
-       {
-        "id": 279015,
-        "name": "Victor Froholdt",
-        "rating": 82,
-        "position": "CM",
-        "card_image": "https://card-image.futmind.com/en/27/279015.png"
-       },
-       {
-        "id": 50566782,
-        "name": "Pablo Rosario",
-        "rating": 80,
-        "position": "CDM",
-        "card_image": "https://card-image.futmind.com/en/27/50566782.png"
-       },
-       {
-        "id": 50584577,
-        "name": "Borja Sainz",
-        "rating": 80,
-        "position": "LW",
-        "card_image": "https://card-image.futmind.com/en/27/50584577.png"
-       }
-      ]
-     }
-    }
-   },
-   "builds": {
-    "console": {
-     "cheap": {
-      "lines": [
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 18
-       }
-      ],
-      "cost": 14600,
-      "score": 17040,
-      "surplus": 40,
-      "players": 19
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 4
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 1
-       }
-      ],
-      "cost": 16700,
-      "score": 17230,
-      "surplus": 230,
-      "players": 5
+      "cost": 71800,
+      "score": 50330,
+      "surplus": 330,
+      "players": 10
      },
      "fast": {
       "lines": [
@@ -9751,55 +8937,62 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 1
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 3
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 28250,
-      "score": 19300,
-      "surplus": 2300,
-      "players": 2
+      "cost": 82550,
+      "score": 51000,
+      "surplus": 1000,
+      "players": 6
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 18
+        "qty": 60
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 14600,
-      "score": 17040,
-      "surplus": 40,
-      "players": 19,
+      "cost": 42650,
+      "score": 50080,
+      "surplus": 80,
+      "players": 61,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 4
+        "score": 5500,
+        "price": 7900,
+        "qty": 9
        },
        {
         "rating": 84,
@@ -9809,10 +9002,10 @@
         "qty": 1
        }
       ],
-      "cost": 16700,
-      "score": 17230,
-      "surplus": 230,
-      "players": 5,
+      "cost": 71800,
+      "score": 50330,
+      "surplus": 330,
+      "players": 10,
       "estimate": true
      },
      "fast": {
@@ -9821,21 +9014,28 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 1
+        "price": 19250,
+        "qty": 2
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 3
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 28250,
-      "score": 19300,
-      "surplus": 2300,
-      "players": 2,
+      "cost": 82550,
+      "score": 51000,
+      "surplus": 1000,
+      "players": 6,
       "estimate": true
      }
     }
@@ -9847,11 +9047,11 @@
    "score": 55000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/225.png",
-   "expires": "22 Days 24 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 5,
+   "order": 2,
    "first_seen": "2026-11-28T18:41+00:00",
-   "expires_at": "2026-12-27T01:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -9861,46 +9061,39 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 64
+        "qty": 66
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 46800,
-      "score": 55220,
-      "surplus": 220,
-      "players": 65
+      "cost": 46850,
+      "score": 55060,
+      "surplus": 60,
+      "players": 67
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 13
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 5500,
+        "price": 7900,
+        "qty": 10
        }
       ],
-      "cost": 54000,
-      "score": 55400,
-      "surplus": 400,
-      "players": 14
+      "cost": 79000,
+      "score": 55000,
+      "surplus": 0,
+      "players": 10
      },
      "fast": {
       "lines": [
@@ -9908,61 +9101,61 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 5
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 4
        }
       ],
-      "cost": 87500,
-      "score": 55000,
-      "surplus": 0,
-      "players": 5
+      "cost": 89500,
+      "score": 55200,
+      "surplus": 200,
+      "players": 6
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 64
+        "qty": 66
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 46800,
-      "score": 55220,
-      "surplus": 220,
-      "players": 65,
+      "cost": 46850,
+      "score": 55060,
+      "surplus": 60,
+      "players": 67,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 13
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 5500,
+        "price": 7900,
+        "qty": 10
        }
       ],
-      "cost": 54000,
-      "score": 55400,
-      "surplus": 400,
-      "players": 14,
+      "cost": 79000,
+      "score": 55000,
+      "surplus": 0,
+      "players": 10,
       "estimate": true
      },
      "fast": {
@@ -9971,14 +9164,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 5
+        "price": 19250,
+        "qty": 2
+       },
+       {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 4
        }
       ],
-      "cost": 87500,
-      "score": 55000,
-      "surplus": 0,
-      "players": 5,
+      "cost": 89500,
+      "score": 55200,
+      "surplus": 200,
+      "players": 6,
       "estimate": true
      }
     }
@@ -9990,11 +9190,11 @@
    "score": 40000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/226.png",
-   "expires": "17 Days 7 Hours",
+   "expires": "14 Days 20 Hours",
    "notes": [],
-   "order": 3,
+   "order": 0,
    "first_seen": "2026-11-30T19:07+00:00",
-   "expires_at": "2026-12-21T08:39+00:00",
+   "expires_at": "2026-12-19T00:09+00:00",
    "reward": {
     "kind": "pack",
     "player": null
@@ -10004,39 +9204,46 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 48
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
+       }
+      ],
+      "cost": 34250,
+      "score": 40120,
+      "surplus": 120,
+      "players": 49
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 7
        },
        {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 46
+        "qty": 2
        }
       ],
-      "cost": 34200,
-      "score": 40280,
-      "surplus": 280,
-      "players": 47
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 10
-       }
-      ],
-      "cost": 40000,
-      "score": 41000,
-      "surplus": 1000,
-      "players": 10
+      "cost": 56700,
+      "score": 40160,
+      "surplus": 160,
+      "players": 9
      },
      "fast": {
       "lines": [
@@ -10044,61 +9251,75 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 3
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 3
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 63250,
-      "score": 41300,
-      "surplus": 1300,
-      "players": 4
+      "cost": 63300,
+      "score": 40000,
+      "surplus": 0,
+      "players": 5
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
+        "score": 830,
+        "price": 700,
+        "qty": 48
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
         "qty": 1
+       }
+      ],
+      "cost": 34250,
+      "score": 40120,
+      "surplus": 120,
+      "players": 49,
+      "estimate": true
+     },
+     "optimal": {
+      "lines": [
+       {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 7
        },
        {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 46
+        "qty": 2
        }
       ],
-      "cost": 34200,
-      "score": 40280,
-      "surplus": 280,
-      "players": 47,
-      "estimate": true
-     },
-     "optimal": {
-      "lines": [
-       {
-        "rating": 86,
-        "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 10
-       }
-      ],
-      "cost": 40000,
-      "score": 41000,
-      "surplus": 1000,
-      "players": 10,
+      "cost": 56700,
+      "score": 40160,
+      "surplus": 160,
+      "players": 9,
       "estimate": true
      },
      "fast": {
@@ -10107,21 +9328,28 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 3
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 3
+       },
+       {
+        "rating": 86,
+        "rarity": "Common",
+        "score": 4100,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 63250,
-      "score": 41300,
-      "surplus": 1300,
-      "players": 4,
+      "cost": 63300,
+      "score": 40000,
+      "surplus": 0,
+      "players": 5,
       "estimate": true
      }
     }
@@ -10133,11 +9361,11 @@
    "score": 132000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/227.png",
-   "expires": "7 Days 20 Hours",
+   "expires": "7 Days 14 Hours",
    "notes": [],
-   "order": 27,
+   "order": 23,
    "first_seen": "2026-11-29T20:44+00:00",
-   "expires_at": "2026-12-11T21:39+00:00",
+   "expires_at": "2026-12-11T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -10488,14 +9716,14 @@
         "qty": 159
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
-        "price": 200,
+        "price": 350,
         "qty": 1
        }
       ],
-      "cost": 111500,
+      "cost": 111650,
       "score": 132005,
       "surplus": 5,
       "players": 160
@@ -10503,39 +9731,32 @@
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 32
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 1
+        "score": 5500,
+        "price": 7900,
+        "qty": 24
        }
       ],
-      "cost": 128700,
-      "score": 132030,
-      "surplus": 30,
-      "players": 33
+      "cost": 189600,
+      "score": 132000,
+      "surplus": 0,
+      "players": 24
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
+        "rating": 88,
         "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 12
+        "score": 8300,
+        "price": 12750,
+        "qty": 16
        }
       ],
-      "cost": 210000,
-      "score": 132000,
-      "surplus": 0,
-      "players": 12
+      "cost": 204000,
+      "score": 132800,
+      "surplus": 800,
+      "players": 16
      }
     },
     "pc": {
@@ -10549,14 +9770,14 @@
         "qty": 159
        },
        {
-        "rating": 73,
+        "rating": 65,
         "rarity": "Common",
         "score": 35,
-        "price": 200,
+        "price": 350,
         "qty": 1
        }
       ],
-      "cost": 111500,
+      "cost": 111650,
       "score": 132005,
       "surplus": 5,
       "players": 160,
@@ -10565,40 +9786,33 @@
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 32
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
-        "qty": 1
+        "score": 5500,
+        "price": 7900,
+        "qty": 24
        }
       ],
-      "cost": 128700,
-      "score": 132030,
-      "surplus": 30,
-      "players": 33,
+      "cost": 189600,
+      "score": 132000,
+      "surplus": 0,
+      "players": 24,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
+        "rating": 88,
         "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 12
+        "score": 8300,
+        "price": 12750,
+        "qty": 16
        }
       ],
-      "cost": 210000,
-      "score": 132000,
-      "surplus": 0,
-      "players": 12,
+      "cost": 204000,
+      "score": 132800,
+      "surplus": 800,
+      "players": 16,
       "estimate": true
      }
     }
@@ -10610,11 +9824,11 @@
    "score": 14000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/228.png",
-   "expires": "3 Days 17 Hours",
+   "expires": "3 Days 14 Hours",
    "notes": [],
-   "order": 22,
+   "order": 18,
    "first_seen": "2026-11-30T19:07+00:00",
-   "expires_at": "2026-12-07T18:40+00:00",
+   "expires_at": "2026-12-07T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -10896,45 +10110,59 @@
      "optimal": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 3
+        "price": 5800,
+        "qty": 1
        },
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 14000,
-      "score": 14400,
-      "surplus": 400,
+      "cost": 19950,
+      "score": 14060,
+      "surplus": 60,
       "players": 4
      },
      "fast": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
+        "price": 7900,
+        "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 81,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 16200,
-      "score": 15100,
-      "surplus": 1100,
+      "cost": 21300,
+      "score": 14080,
+      "surplus": 80,
       "players": 3
      }
     },
@@ -10958,46 +10186,60 @@
      "optimal": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 3
+        "price": 5800,
+        "qty": 1
        },
        {
-        "rating": 85,
+        "rating": 84,
         "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 830,
+        "price": 700,
+        "qty": 2
        }
       ],
-      "cost": 14000,
-      "score": 14400,
-      "surplus": 400,
+      "cost": 19950,
+      "score": 14060,
+      "surplus": 60,
       "players": 4,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
+        "rating": 88,
+        "rarity": "Common",
+        "score": 8300,
+        "price": 12750,
+        "qty": 1
+       },
+       {
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 2
+        "price": 7900,
+        "qty": 1
        },
        {
-        "rating": 86,
+        "rating": 81,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
+        "score": 280,
+        "price": 650,
         "qty": 1
        }
       ],
-      "cost": 16200,
-      "score": 15100,
-      "surplus": 1100,
+      "cost": 21300,
+      "score": 14080,
+      "surplus": 80,
       "players": 3,
       "estimate": true
      }
@@ -11010,11 +10252,11 @@
    "score": 35000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/229.png",
-   "expires": "4 Days 16 Hours",
+   "expires": "4 Days 14 Hours",
    "notes": [],
-   "order": 21,
+   "order": 17,
    "first_seen": "2026-12-01T19:52+00:00",
-   "expires_at": "2026-12-08T17:40+00:00",
+   "expires_at": "2026-12-08T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -11351,24 +10593,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 40
+        "qty": 42
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 30000,
-      "score": 35300,
-      "surplus": 300,
-      "players": 41
+      "cost": 30050,
+      "score": 35140,
+      "surplus": 140,
+      "players": 43
      },
      "optimal": {
       "lines": [
@@ -11376,28 +10618,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 6
        },
        {
-        "rating": 86,
+        "rating": 85,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 7
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
+        "score": 2100,
+        "price": 2900,
         "qty": 1
        }
       ],
-      "cost": 34800,
-      "score": 35030,
-      "surplus": 30,
-      "players": 9
+      "cost": 50300,
+      "score": 35100,
+      "surplus": 100,
+      "players": 7
      },
      "fast": {
       "lines": [
@@ -11405,18 +10640,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 3
        }
       ],
-      "cost": 49750,
+      "cost": 57500,
       "score": 35900,
       "surplus": 900,
       "players": 4
@@ -11426,24 +10661,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 40
+        "qty": 42
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 30000,
-      "score": 35300,
-      "surplus": 300,
-      "players": 41,
+      "cost": 30050,
+      "score": 35140,
+      "surplus": 140,
+      "players": 43,
       "estimate": true
      },
      "optimal": {
@@ -11452,28 +10687,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 6
        },
        {
-        "rating": 86,
+        "rating": 85,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 7
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
+        "score": 2100,
+        "price": 2900,
         "qty": 1
        }
       ],
-      "cost": 34800,
-      "score": 35030,
-      "surplus": 30,
-      "players": 9,
+      "cost": 50300,
+      "score": 35100,
+      "surplus": 100,
+      "players": 7,
       "estimate": true
      },
      "fast": {
@@ -11482,18 +10710,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 3
        }
       ],
-      "cost": 49750,
+      "cost": 57500,
       "score": 35900,
       "surplus": 900,
       "players": 4,
@@ -11508,11 +10736,11 @@
    "score": 26000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/230.png",
-   "expires": "1 Days 18 Hours",
+   "expires": "1 Days 14 Hours",
    "notes": [],
-   "order": 26,
+   "order": 22,
    "first_seen": "2026-11-29T20:44+00:00",
-   "expires_at": "2026-12-05T19:40+00:00",
+   "expires_at": "2026-12-05T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -11828,24 +11056,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 29
+        "qty": 31
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 22300,
-      "score": 26170,
-      "surplus": 170,
-      "players": 30
+      "cost": 22350,
+      "score": 26010,
+      "surplus": 10,
+      "players": 32
      },
      "optimal": {
       "lines": [
@@ -11853,21 +11081,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 4
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 5
+        "price": 5800,
+        "qty": 1
        }
       ],
-      "cost": 26100,
-      "score": 26000,
-      "surplus": 0,
-      "players": 6
+      "cost": 37400,
+      "score": 26100,
+      "surplus": 100,
+      "players": 5
      },
      "fast": {
       "lines": [
@@ -11875,18 +11103,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 39000,
+      "cost": 44300,
       "score": 26100,
       "surplus": 100,
       "players": 3
@@ -11896,24 +11124,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 29
+        "qty": 31
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 22300,
-      "score": 26170,
-      "surplus": 170,
-      "players": 30,
+      "cost": 22350,
+      "score": 26010,
+      "surplus": 10,
+      "players": 32,
       "estimate": true
      },
      "optimal": {
@@ -11922,21 +11150,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 4
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 5
+        "price": 5800,
+        "qty": 1
        }
       ],
-      "cost": 26100,
-      "score": 26000,
-      "surplus": 0,
-      "players": 6,
+      "cost": 37400,
+      "score": 26100,
+      "surplus": 100,
+      "players": 5,
       "estimate": true
      },
      "fast": {
@@ -11945,18 +11173,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 2
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 39000,
+      "cost": 44300,
       "score": 26100,
       "surplus": 100,
       "players": 3,
@@ -11971,11 +11199,11 @@
    "score": 85000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/231.png",
-   "expires": "1 Days 22 Hours",
+   "expires": "1 Days 14 Hours",
    "notes": [],
-   "order": 25,
+   "order": 21,
    "first_seen": "2026-11-28T18:41+00:00",
-   "expires_at": "2026-12-05T23:40+00:00",
+   "expires_at": "2026-12-05T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -12318,39 +11546,39 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 100
+        "qty": 103
        }
       ],
-      "cost": 72000,
-      "score": 85100,
-      "surplus": 100,
-      "players": 101
+      "cost": 72100,
+      "score": 85490,
+      "surplus": 490,
+      "players": 103
      },
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 14
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 21
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 84000,
-      "score": 86100,
-      "surplus": 1100,
-      "players": 21
+      "cost": 122200,
+      "score": 85200,
+      "surplus": 200,
+      "players": 16
      },
      "fast": {
       "lines": [
@@ -12358,61 +11586,61 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 7
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 1
+        "price": 12750,
+        "qty": 9
        }
       ],
-      "cost": 133250,
-      "score": 85300,
-      "surplus": 300,
-      "players": 8
+      "cost": 134000,
+      "score": 85700,
+      "surplus": 700,
+      "players": 10
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 100
+        "qty": 103
        }
       ],
-      "cost": 72000,
-      "score": 85100,
-      "surplus": 100,
-      "players": 101,
+      "cost": 72100,
+      "score": 85490,
+      "surplus": 490,
+      "players": 103,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 14
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 21
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 84000,
-      "score": 86100,
-      "surplus": 1100,
-      "players": 21,
+      "cost": 122200,
+      "score": 85200,
+      "surplus": 200,
+      "players": 16,
       "estimate": true
      },
      "fast": {
@@ -12421,21 +11649,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 7
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 1
+        "price": 12750,
+        "qty": 9
        }
       ],
-      "cost": 133250,
-      "score": 85300,
-      "surplus": 300,
-      "players": 8,
+      "cost": 134000,
+      "score": 85700,
+      "surplus": 700,
+      "players": 10,
       "estimate": true
      }
     }
@@ -12447,11 +11675,11 @@
    "score": 346000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/232.png",
-   "expires": "16 Days 19 Hours",
+   "expires": "16 Days 14 Hours",
    "notes": [],
-   "order": 51,
+   "order": 47,
    "first_seen": "2026-11-29T20:44+00:00",
-   "expires_at": "2026-12-20T20:40+00:00",
+   "expires_at": "2026-12-20T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -12810,46 +12038,39 @@
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 84
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 5500,
+        "price": 7900,
+        "qty": 63
        }
       ],
-      "cost": 338000,
+      "cost": 497700,
       "score": 346500,
       "surplus": 500,
-      "players": 85
+      "players": 63
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
+        "rating": 90,
         "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 30
+        "score": 14000,
+        "price": 28250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 2
+        "price": 12750,
+        "qty": 40
        }
       ],
-      "cost": 546500,
-      "score": 346600,
-      "surplus": 600,
-      "players": 32
+      "cost": 538250,
+      "score": 346000,
+      "surplus": 0,
+      "players": 41
      }
     },
     "pc": {
@@ -12872,47 +12093,40 @@
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 84
-       },
-       {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
+        "score": 5500,
+        "price": 7900,
+        "qty": 63
        }
       ],
-      "cost": 338000,
+      "cost": 497700,
       "score": 346500,
       "surplus": 500,
-      "players": 85,
+      "players": 63,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
+        "rating": 90,
         "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 30
+        "score": 14000,
+        "price": 28250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 2
+        "price": 12750,
+        "qty": 40
        }
       ],
-      "cost": 546500,
-      "score": 346600,
-      "surplus": 600,
-      "players": 32,
+      "cost": 538250,
+      "score": 346000,
+      "surplus": 0,
+      "players": 41,
       "estimate": true
      }
     }
@@ -12924,11 +12138,11 @@
    "score": 85000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/233.png",
-   "expires": "2 Days 17 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 24,
+   "order": 20,
    "first_seen": "2026-11-29T18:44+00:00",
-   "expires_at": "2026-12-06T18:40+00:00",
+   "expires_at": "2026-12-06T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -13258,39 +12472,39 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 100
+        "qty": 103
        }
       ],
-      "cost": 72000,
-      "score": 85100,
-      "surplus": 100,
-      "players": 101
+      "cost": 72100,
+      "score": 85490,
+      "surplus": 490,
+      "players": 103
      },
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 14
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 21
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 84000,
-      "score": 86100,
-      "surplus": 1100,
-      "players": 21
+      "cost": 122200,
+      "score": 85200,
+      "surplus": 200,
+      "players": 16
      },
      "fast": {
       "lines": [
@@ -13298,61 +12512,61 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 7
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 1
+        "price": 12750,
+        "qty": 9
        }
       ],
-      "cost": 133250,
-      "score": 85300,
-      "surplus": 300,
-      "players": 8
+      "cost": 134000,
+      "score": 85700,
+      "surplus": 700,
+      "players": 10
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 100
+        "qty": 103
        }
       ],
-      "cost": 72000,
-      "score": 85100,
-      "surplus": 100,
-      "players": 101,
+      "cost": 72100,
+      "score": 85490,
+      "surplus": 490,
+      "players": 103,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
+        "rating": 87,
+        "rarity": "Common",
+        "score": 5500,
+        "price": 7900,
+        "qty": 14
+       },
+       {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 21
+        "price": 5800,
+        "qty": 2
        }
       ],
-      "cost": 84000,
-      "score": 86100,
-      "surplus": 1100,
-      "players": 21,
+      "cost": 122200,
+      "score": 85200,
+      "surplus": 200,
+      "players": 16,
       "estimate": true
      },
      "fast": {
@@ -13361,21 +12575,21 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
-        "qty": 7
+        "price": 19250,
+        "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 1
+        "price": 12750,
+        "qty": 9
        }
       ],
-      "cost": 133250,
-      "score": 85300,
-      "surplus": 300,
-      "players": 8,
+      "cost": 134000,
+      "score": 85700,
+      "surplus": 700,
+      "players": 10,
       "estimate": true
      }
     }
@@ -13387,11 +12601,11 @@
    "score": 35000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/234.png",
-   "expires": "2 Days 17 Hours",
+   "expires": "2 Days 14 Hours",
    "notes": [],
-   "order": 23,
+   "order": 19,
    "first_seen": "2026-11-29T18:44+00:00",
-   "expires_at": "2026-12-06T18:40+00:00",
+   "expires_at": "2026-12-06T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -13735,24 +12949,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 40
+        "qty": 42
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 30000,
-      "score": 35300,
-      "surplus": 300,
-      "players": 41
+      "cost": 30050,
+      "score": 35140,
+      "surplus": 140,
+      "players": 43
      },
      "optimal": {
       "lines": [
@@ -13760,28 +12974,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 6
        },
        {
-        "rating": 86,
+        "rating": 85,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 7
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
+        "score": 2100,
+        "price": 2900,
         "qty": 1
        }
       ],
-      "cost": 34800,
-      "score": 35030,
-      "surplus": 30,
-      "players": 9
+      "cost": 50300,
+      "score": 35100,
+      "surplus": 100,
+      "players": 7
      },
      "fast": {
       "lines": [
@@ -13789,18 +12996,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 3
        }
       ],
-      "cost": 49750,
+      "cost": 57500,
       "score": 35900,
       "surplus": 900,
       "players": 4
@@ -13810,24 +13017,24 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 40
+        "qty": 42
+       },
+       {
+        "rating": 81,
+        "rarity": "Common",
+        "score": 280,
+        "price": 650,
+        "qty": 1
        }
       ],
-      "cost": 30000,
-      "score": 35300,
-      "surplus": 300,
-      "players": 41,
+      "cost": 30050,
+      "score": 35140,
+      "surplus": 140,
+      "players": 43,
       "estimate": true
      },
      "optimal": {
@@ -13836,28 +13043,21 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 6
        },
        {
-        "rating": 86,
+        "rating": 85,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 7
-       },
-       {
-        "rating": 84,
-        "rarity": "Common",
-        "score": 830,
-        "price": 700,
+        "score": 2100,
+        "price": 2900,
         "qty": 1
        }
       ],
-      "cost": 34800,
-      "score": 35030,
-      "surplus": 30,
-      "players": 9,
+      "cost": 50300,
+      "score": 35100,
+      "surplus": 100,
+      "players": 7,
       "estimate": true
      },
      "fast": {
@@ -13866,18 +13066,18 @@
         "rating": 89,
         "rarity": "Common",
         "score": 11000,
-        "price": 17500,
+        "price": 19250,
         "qty": 1
        },
        {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
         "qty": 3
        }
       ],
-      "cost": 49750,
+      "cost": 57500,
       "score": 35900,
       "surplus": 900,
       "players": 4,
@@ -13892,11 +13092,11 @@
    "score": 17000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/235.png",
-   "expires": "4 Days 17 Hours",
+   "expires": "4 Days 14 Hours",
    "notes": [],
-   "order": 20,
+   "order": 16,
    "first_seen": "2026-12-01T19:52+00:00",
-   "expires_at": "2026-12-08T18:40+00:00",
+   "expires_at": "2026-12-08T18:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -14170,33 +13370,26 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 18
+        "qty": 21
        }
       ],
-      "cost": 14600,
-      "score": 17040,
-      "surplus": 40,
-      "players": 19
+      "cost": 14700,
+      "score": 17430,
+      "surplus": 430,
+      "players": 21
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 4
+        "score": 5500,
+        "price": 7900,
+        "qty": 3
        },
        {
         "rating": 84,
@@ -14206,66 +13399,59 @@
         "qty": 1
        }
       ],
-      "cost": 16700,
-      "score": 17230,
-      "surplus": 230,
-      "players": 5
+      "cost": 24400,
+      "score": 17330,
+      "surplus": 330,
+      "players": 4
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 1
-       },
-       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 2
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 28250,
-      "score": 19300,
-      "surplus": 2300,
-      "players": 2
+      "cost": 26200,
+      "score": 17430,
+      "surplus": 430,
+      "players": 3
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 18
+        "qty": 21
        }
       ],
-      "cost": 14600,
-      "score": 17040,
-      "surplus": 40,
-      "players": 19,
+      "cost": 14700,
+      "score": 17430,
+      "surplus": 430,
+      "players": 21,
       "estimate": true
      },
      "optimal": {
       "lines": [
        {
-        "rating": 86,
+        "rating": 87,
         "rarity": "Common",
-        "score": 4100,
-        "price": 4000,
-        "qty": 4
+        "score": 5500,
+        "price": 7900,
+        "qty": 3
        },
        {
         "rating": 84,
@@ -14275,33 +13461,33 @@
         "qty": 1
        }
       ],
-      "cost": 16700,
-      "score": 17230,
-      "surplus": 230,
-      "players": 5,
+      "cost": 24400,
+      "score": 17330,
+      "surplus": 330,
+      "players": 4,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
-        "rating": 89,
-        "rarity": "Common",
-        "score": 11000,
-        "price": 17500,
-        "qty": 1
-       },
-       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
+        "price": 12750,
+        "qty": 2
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
         "qty": 1
        }
       ],
-      "cost": 28250,
-      "score": 19300,
-      "surplus": 2300,
-      "players": 2,
+      "cost": 26200,
+      "score": 17430,
+      "surplus": 430,
+      "players": 3,
       "estimate": true
      }
     }
@@ -14313,11 +13499,11 @@
    "score": 75000,
    "min_rating": 45,
    "image": "https://futmind.com/image-generator/sbc/236.png",
-   "expires": "21 Days 10 Hours",
+   "expires": "16 Days 19 Hours",
    "notes": [],
-   "order": 8,
+   "order": 5,
    "first_seen": "2026-11-27T20:50+00:00",
-   "expires_at": "2026-12-25T11:40+00:00",
+   "expires_at": "2026-12-20T23:10+00:00",
    "reward": {
     "kind": "player",
     "player": {
@@ -14653,24 +13839,17 @@
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 88
+        "qty": 91
        }
       ],
-      "cost": 63600,
-      "score": 75140,
-      "surplus": 140,
-      "players": 89
+      "cost": 63700,
+      "score": 75530,
+      "surplus": 530,
+      "players": 91
      },
      "optimal": {
       "lines": [
@@ -14678,74 +13857,74 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 12
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 17
+        "price": 5800,
+        "qty": 2
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
+        "qty": 1
        }
       ],
-      "cost": 74100,
-      "score": 75200,
-      "surplus": 200,
-      "players": 18
+      "cost": 107100,
+      "score": 75030,
+      "surplus": 30,
+      "players": 15
      },
      "fast": {
       "lines": [
        {
+        "rating": 89,
+        "rarity": "Common",
+        "score": 11000,
+        "price": 19250,
+        "qty": 2
+       },
+       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 8
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 12750,
+        "qty": 6
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 96100,
-      "score": 76000,
-      "surplus": 1000,
-      "players": 10
+      "cost": 120800,
+      "score": 75900,
+      "surplus": 900,
+      "players": 9
      }
     },
     "pc": {
      "cheap": {
       "lines": [
        {
-        "rating": 85,
-        "rarity": "Common",
-        "score": 2100,
-        "price": 2000,
-        "qty": 1
-       },
-       {
         "rating": 84,
         "rarity": "Common",
         "score": 830,
         "price": 700,
-        "qty": 88
+        "qty": 91
        }
       ],
-      "cost": 63600,
-      "score": 75140,
-      "surplus": 140,
-      "players": 89,
+      "cost": 63700,
+      "score": 75530,
+      "surplus": 530,
+      "players": 91,
       "estimate": true
      },
      "optimal": {
@@ -14754,51 +13933,58 @@
         "rating": 87,
         "rarity": "Common",
         "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 7900,
+        "qty": 12
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
-        "qty": 17
+        "price": 5800,
+        "qty": 2
+       },
+       {
+        "rating": 84,
+        "rarity": "Common",
+        "score": 830,
+        "price": 700,
+        "qty": 1
        }
       ],
-      "cost": 74100,
-      "score": 75200,
-      "surplus": 200,
-      "players": 18,
+      "cost": 107100,
+      "score": 75030,
+      "surplus": 30,
+      "players": 15,
       "estimate": true
      },
      "fast": {
       "lines": [
        {
+        "rating": 89,
+        "rarity": "Common",
+        "score": 11000,
+        "price": 19250,
+        "qty": 2
+       },
+       {
         "rating": 88,
         "rarity": "Common",
         "score": 8300,
-        "price": 10750,
-        "qty": 8
-       },
-       {
-        "rating": 87,
-        "rarity": "Common",
-        "score": 5500,
-        "price": 6100,
-        "qty": 1
+        "price": 12750,
+        "qty": 6
        },
        {
         "rating": 86,
         "rarity": "Common",
         "score": 4100,
-        "price": 4000,
+        "price": 5800,
         "qty": 1
        }
       ],
-      "cost": 96100,
-      "score": 76000,
-      "surplus": 1000,
-      "players": 10,
+      "cost": 120800,
+      "score": 75900,
+      "surplus": 900,
+      "players": 9,
       "estimate": true
      }
     }
